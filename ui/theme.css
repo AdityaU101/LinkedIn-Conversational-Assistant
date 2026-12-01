@@ -1,0 +1,108 @@
+/* App styles. Colours come from --om-* variables injected per mode by ui/components.py (load_theme), so every rule
+   works in light and dark mode. Card and badge language adapted from Krish Naik's OpenMatch frontend. */
+
+/* ---- page frame ---- */
+.block-container { padding-top: 4.2rem; padding-bottom: 3rem; max-width: 1240px; }
+h1 { font-weight: 700; letter-spacing: -0.02em; }
+h2, h3 { font-weight: 650; letter-spacing: -0.01em; }
+div[data-testid="stCaptionContainer"] { color: var(--om-muted); }
+
+/* bordered containers become soft cards */
+div[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 14px; }
+div[data-testid="stVerticalBlock"] > div[data-testid="stVerticalBlockBorderWrapper"]:has(> div > div[data-testid="stVerticalBlock"]) {
+  background: var(--om-card); box-shadow: var(--om-shadow); border-color: var(--om-line); }
+div[data-testid="stMetric"] { background: var(--om-surface); border-radius: 12px; padding: 12px 16px; }
+div[data-testid="stExpander"] details { border-radius: 12px; border-color: var(--om-line); }
+.stButton button, .stLinkButton a, .stDownloadButton button { font-weight: 550; }
+
+/* ---- top status strip (app.py) ---- */
+div.st-key-topbar { border-bottom: 1px solid var(--om-line); padding-bottom: .55rem; margin-bottom: 1.1rem; }
+div.st-key-topbar p { margin: 0; }
+.om-cv { font-size: .88rem; color: var(--om-muted); }
+.om-cv b { color: var(--om-text); font-weight: 600; }
+
+/* ---- badges and tones ---- */
+.om-badge { padding: 2px 10px; margin: 2px 4px 2px 0; border-radius: 999px; display: inline-block; white-space: nowrap;
+            font-weight: 500; }
+.om-good { background: var(--om-good-bg); color: var(--om-good-fg); }
+.om-warn { background: var(--om-warn-bg); color: var(--om-warn-fg); }
+.om-neutral { background: var(--om-neutral-bg); color: var(--om-neutral-fg); }
+.om-bad { background: var(--om-bad-bg); color: var(--om-bad-fg); }
+.om-info { background: var(--om-info-bg); color: var(--om-info-fg); }
+.om-muted { color: var(--om-muted); }
+.om-empty { padding: 1.4rem; border: 1px dashed var(--om-line); border-radius: 12px; color: var(--om-muted);
+            text-align: center; background: var(--om-surface); }
+
+/* ---- landing page ---- */
+.om-landing-hero { background: linear-gradient(135deg, var(--om-hero-from), var(--om-hero-to)); color: #fff;
+                   border-radius: 20px; padding: 3.2rem 3rem 2.8rem; margin-bottom: 1.4rem; }
+.om-eyebrow { display: inline-block; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+              background: rgba(255,255,255,.16); padding: 4px 12px; border-radius: 999px; margin-bottom: 1.1rem; }
+.om-landing-hero h1 { color: #fff; font-size: 2.9rem; line-height: 1.12; margin: 0 0 .9rem; padding: 0; max-width: 820px; }
+.om-landing-hero p { font-size: 1.12rem; line-height: 1.6; opacity: .92; max-width: 720px; margin: 0; }
+.om-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: .4rem 0 2rem; }
+.om-stat-card { background: var(--om-card); border: 1px solid var(--om-line); border-radius: 14px; padding: 1rem 1.2rem;
+                box-shadow: var(--om-shadow); }
+.om-stat-card .v { font-size: 1.7rem; font-weight: 700; color: var(--om-text); line-height: 1.2; }
+.om-stat-card .l { font-size: .84rem; color: var(--om-muted); margin-top: .15rem; }
+.om-section-title { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.01em; margin: 1.6rem 0 .25rem; }
+.om-section-sub { color: var(--om-muted); margin-bottom: 1rem; }
+.om-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.6rem; }
+.om-step-card { border: 1px solid var(--om-line); border-radius: 14px; padding: 1.2rem 1.3rem; background: var(--om-card); }
+.om-step-num { width: 2rem; height: 2rem; border-radius: 50%; background: var(--om-accent-soft); color: var(--om-accent);
+               display: inline-flex; align-items: center; justify-content: center; font-weight: 700; margin-bottom: .6rem; }
+.om-step-card h4 { margin: 0 0 .3rem; padding: 0; font-size: 1.02rem; }
+.om-step-card p { margin: 0; color: var(--om-muted); font-size: .92rem; line-height: 1.5; }
+div[class*="st-key-feature-"] h4 { font-size: 1.02rem; padding-top: 0; }
+div[class*="st-key-feature-"] p { color: var(--om-muted); font-size: .92rem; line-height: 1.5; }
+.om-footer { color: var(--om-muted); font-size: .82rem; border-top: 1px solid var(--om-line); padding-top: 1rem; margin-top: 2rem; }
+@media (max-width: 900px) {
+  .om-stats { grid-template-columns: repeat(2, 1fr); }
+  .om-steps { grid-template-columns: 1fr; }
+  .om-landing-hero { padding: 2rem 1.4rem; }
+  .om-landing-hero h1 { font-size: 2.1rem; }
+}
+
+/* ---- dashboard tiles (st.container(key="bento-…")) ---- */
+div[class*="st-key-bento-"] { border-radius: 16px; }
+div[class*="st-key-bento-"] h3 { font-size: 1.08rem; padding-top: 0; }
+div.st-key-bento-hero { background: linear-gradient(135deg, var(--om-hero-from), var(--om-hero-to)); border-color: transparent; }
+.om-hero { color: #ffffff; padding: .4rem .2rem; }
+.om-hero-label { font-size: .92rem; opacity: .9; }
+.om-hero-value { font-size: 4rem; font-weight: 700; line-height: 1.15; margin: .8rem 0 .5rem; }
+.om-hero-note { font-size: .85rem; opacity: .92; line-height: 1.45; }
+.om-stat-label { font-size: .8rem; color: var(--om-muted); }
+.om-stat-value { font-size: 1.7rem; font-weight: 700; line-height: 1.25; }
+.om-stat-note { font-size: .78rem; color: var(--om-muted); }
+.om-row { display: flex; align-items: center; gap: .7rem; padding: .5rem 0; border-bottom: 1px solid var(--om-line); font-size: .9rem; }
+.om-row:last-child { border-bottom: 0; }
+.om-row-main { flex: 1; min-width: 0; line-height: 1.35; }
+.om-row small { color: var(--om-muted); }
+.om-rank { width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--om-info-bg); color: var(--om-info-fg);
+           font-weight: 700; font-size: .8rem; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+
+/* ---- job cards ---- */
+.om-job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.om-job-title { font-size: 1.1rem; font-weight: 650; }
+.om-job-meta { color: var(--om-muted); font-size: .86rem; margin: .15rem 0 .5rem; }
+.om-job-skills { margin-top: .15rem; line-height: 1.9; display: flex; align-items: baseline; }
+.om-job-label { flex: none; width: 4.6rem; color: var(--om-muted); font-size: .8rem; }
+.om-job-none { color: var(--om-muted); font-size: .82rem; }
+div.st-key-filter-chips button, div.st-key-adz-suggest button { border-radius: 999px; padding: 0 .8rem; min-height: 1.9rem;
+                                                                  font-size: .82rem; }
+
+/* ---- cited explanation sentences ---- */
+.om-sent { padding: .45rem .7rem; border-left: 3px solid var(--om-good-fg); margin: .35rem 0; background: var(--om-surface);
+           border-radius: 0 10px 10px 0; }
+.om-sent.rej { border-left-color: var(--om-bad-fg); text-decoration: line-through; opacity: .75; }
+.om-cite { font-family: ui-monospace, monospace; font-size: .72rem; color: var(--om-info-fg); background: var(--om-info-bg);
+           padding: 0 6px; border-radius: 6px; margin-left: 3px; }
+
+/* ---- pipeline funnel ---- */
+.om-funnel { display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; font-size: .82rem; }
+.om-step { background: var(--om-neutral-bg); color: var(--om-neutral-fg); border-radius: 8px; padding: 3px 10px; }
+.om-arrow { color: var(--om-muted); }
+
+table.om-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-bottom: 1rem; }
+table.om-table th { text-align: left; font-weight: 600; color: var(--om-muted); font-size: .8rem; padding: .45rem .7rem; border-bottom: 1px solid var(--om-line); }
+table.om-table td { padding: .55rem .7rem; border-bottom: 1px solid var(--om-line); vertical-align: top; }

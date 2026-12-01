@@ -1,55 +1,38 @@
-# Secrets
+# secrets
 .env
-.env.*
-!.env.example
+kaggle.json
 
-# Python
+# data (large / private) — keep folder structure only
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# router logs and caches may contain prompt text
+router/logs/
+.cache/
+
+# python
 __pycache__/
-*.py[cod]
+*.pyc
 .venv/
-venv/
 .pytest_cache/
-*.egg-info/
+.ruff_cache/
+.ipynb_checkpoints/
 
-# Data: raw datasets and everything derived are never committed
-Data/raw/
-Data/processed/
-Data/normalized/
-Data/indexes/
-Data/cache/
-Data/uploads/
-Data/splits/
-Data/results/
-Data/annotations/
-Data/*.db
-Data/*.db-*
-*.parquet
-*.faiss
-*.index
-*.pkl
-
-# Original dataset copies kept at the workspace root
-/postings.csv
-/clean_jobs.csv
-/gitattributes
-/linkedin_job_posts_insights.xlsx
-/archive/
-/archive-2/
-/db_31_0_csv/
-/resume_corpus-master/
-/osmt-develop/
-/.prior_scaffold_backup.tar.gz
-
-# Model artefacts
-*.safetensors
-*.bin
+# models / indexes
 *.gguf
+*.faiss
+*.safetensors
 
-# OS / IDE
 .DS_Store
-.idea/
-.vscode/
-*.log
 
-# Playwright MCP screenshots/snapshots (may show resume content)
-.playwright-mcp/
+
+DECISIONS.md 
+CLAUDE.md
+IMPLEMENTATION_STEPS.md
+# course-provided reference material (not ours to redistribute)
+project-given/
+
+# planning docs kept local
+IMPLEMENTATION_STEPS.md
+DIFF.*FA26-Group-Proposal-Group3-Project3.pdf

@@ -1,0 +1,93 @@
+# Single shared config. Model swaps are one-line changes under `routes`.
+seed: 573
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+  results: eval/results
+  router_log: router/logs/calls.jsonl
+
+providers:            # rpm: client-side throttle under the free-tier limit; 429s are also retried with backoff
+  ollama:     {base_url: http://localhost:11434/v1, api_key_env: null,               private_ok: true}
+  asu:        {base_url: https://openai.rc.asu.edu/v1, api_key_env: ASU_API_KEY, private_ok: false, rpm: 120}  # ASU Voyager gateway, free (D31); 30-call burst ran at ~300/min without 429s
+  azure:      {base_url: https://gemini.openai.azure.com/openai/v1, api_key_env: AZURE_OPENAI_API_KEY, private_ok: false, rpm: 30}  # proprietary baseline only (D31); billed
+  mlx:        {base_url: http://localhost:8090/v1, api_key_env: null, private_ok: true, send_model: default_model, timeout_s: 900}   # RQ2 LoRA student, scripts/qlora_mlx.sh serve (D34); superseded by llamacpp (D53)
+  llamacpp:   {base_url: http://localhost:8091/v1, api_key_env: null, private_ok: true, timeout_s: 900}   # RQ2 T4 LoRA student, scripts/qlora_t4_serve.sh (D53)
+  groq:       {base_url: https://api.groq.com/openai/v1, api_key_env: GROQ_API_KEY,  private_ok: false, rpm: 6}   # superseded by asu (D31); free tier: 1K req/day, 200K tokens/day per model
+  gemini:     {base_url: https://generativelanguage.googleapis.com/v1beta/openai/, api_key_env: GEMINI_API_KEY, private_ok: false, rpm: 8, enabled: false}  # superseded by azure (D31)
+  openrouter: {base_url: https://openrouter.ai/api/v1,   api_key_env: OPENROUTER_API_KEY, private_ok: false, enabled: false}  # optional fallback
+
+# Only documents from these sources may go to hosted providers (D2: "anonymized Kaggle text").
+# Anything else (resume_corpus, uploaded CVs) is private -> local Ollama only.
+public_sources: [kaggle_linkedin_postings, kaggle_resume_dataset, adzuna]   # adzuna: live public job ads
+
+# task -> provider/model. Real CVs (private data) may only use providers with private_ok: true.
+routes:
+  extract_cv:       {provider: ollama,     model: llama3.1:8b}
+  extract_job:      {provider: asu,        model: gpt-oss-120b, fallback: {provider: ollama, model: llama3.1:8b}}
+  normalize_tiebreak: {provider: ollama,   model: qwen2.5:7b}
+  infer_edges:      {provider: ollama,     model: qwen2.5:7b}
+  explain:          {provider: ollama,     model: llama3.1:8b}
+  critic:           {provider: ollama,     model: qwen2.5:7b}
+  verify_gaps:      {provider: ollama,     model: qwen2.5:7b}
+  normalize_occupation: {provider: ollama, model: qwen2.5:7b}   # role/posting -> O*NET with context (D50); local
+  optimize_profile: {provider: ollama,     model: llama3.1:8b}
+  research:         {provider: ollama,     model: llama3.1:8b}
+  judge_relevance:  {provider: asu,        model: gpt-oss-120b}  # secondary judge only (D28); public text only
+  chat:             {provider: ollama,     model: llama3.1:8b}
+  proprietary_baseline: {provider: azure, model: gpt-5-mini}   # anonymized Kaggle text only (D2, D31)
+
+# RQ1 extraction benchmark: every model runs the same prompt on the same 150 docs (hosted: the 120 public ones).
+# Runs per model: 3 for hosted models, 1 for local Ollama (D25).
+benchmark_models:
+  - {provider: ollama, model: llama3.1:8b}
+  - {provider: ollama, model: qwen2.5:7b}
+  - {provider: ollama, model: gemma2:9b}
+  - {provider: asu,    model: gpt-oss-120b}
+  - {provider: asu,    model: llama4-maverick-17b}
+  - {provider: asu,    model: gemma4-31b-it}
+  - {provider: azure,  model: gpt-5-mini, proprietary: true}
+  # - {provider: mlx,  model: qwen2.5-7b-qlora}     # RQ2 student (D34), n=10 MLX checkpoint; superseded by the T4 run (D53)
+  - {provider: llamacpp, model: qwen2.5-7b-jobx}   # RQ2 student, Colab T4 QLoRA (D52/D53); local, scored on the 60-doc subset (D36)
+
+# Extra request params per model (reasoning models: keep thinking short so JSON fits the budget).
+model_params:
+  openai/gpt-oss-20b:  {reasoning_effort: low}
+  openai/gpt-oss-120b: {reasoning_effort: low}
+  gpt-oss-120b:        {reasoning_effort: low}     # same model on ASU Voyager
+  # gpt-5-mini only accepts the default temperature (1) and max_completion_tokens, which also counts reasoning tokens
+  gpt-5-mini:          {reasoning_effort: low, temperature: null, max_tokens_field: max_completion_tokens, max_tokens_add: 4000}
+
+# List prices in USD per 1M tokens [input, output], used to compute $/1K docs. Local Ollama = 0.
+# A hosted model missing here logs cost_usd = null. CHECK BEFORE REPORTING:
+# - ASU Voyager is free; its catalog shows one "indicative" $/1M value per model, used here for both input and output.
+# - gpt-5-mini: OpenAI list price as last known; confirm against the Azure pricing page.
+prices_per_1m:
+  openai/gpt-oss-20b:  [0.075, 0.30]
+  openai/gpt-oss-120b: [0.15, 0.60]
+  gpt-oss-120b:        [0.21, 0.21]
+  llama4-maverick-17b: [1.00, 1.00]
+  gemma4-31b-it:       [0.44, 0.44]
+  gpt-5-mini:          [0.25, 2.00]
+
+llm:
+  temperature: 0
+  runs_per_model: 3
+  chunk_words: [200, 500]
+  chunk_overlap: 0.10
+
+data:                        # Phase 1 (R1) — frozen once ingest.build has run
+  dedupe: {num_perm: 128, shingle_words: 5, lsh_threshold: 0.9, handcheck_pairs: 200}
+  working_set: {jobs: 20000, resumes_kaggle: all, resumes_corpus: 2500}
+  splits: {train: 0.8, dev: 0.1, test: 0.1}
+  test_sets: {extraction_jobs: 75, extraction_resumes_kaggle: 45, extraction_resumes_corpus: 30,
+              ranking_profiles_kaggle: 25, ranking_profiles_corpus: 15}
+
+stats:
+  alpha: 0.05
+  bootstrap_resamples: 10000
+  permutations: 10000
+  noninferiority_delta: {extraction_f1: 3.0, ndcg10: 0.02}
+  correction: holm

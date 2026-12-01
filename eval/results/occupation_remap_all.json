@@ -1,0 +1,6000 @@
+{
+ "roles": [
+  {
+   "cv": "cvk_13072019",
+   "role": "OWNER",
+   "old": "Urologists",
+   "new": "Insurance Claims and Policy Processing Clerks",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_13072019",
+   "role": "PROJECT COORDINATOR",
+   "old": "Construction Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_13072019",
+   "role": "EXECUTIVE ASSISTANT",
+   "old": "Executive Secretaries and Executive Administrative Assistants",
+   "new": "Executive Secretaries and Executive Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_13072019",
+   "role": "ASSISTANT PROJECT MANAGER",
+   "old": "Executive Secretaries and Executive Administrative Assistants",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_13072019",
+   "role": "PROJECT ACCOUNTANT",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_13072019",
+   "role": "PROJECT MANAGER",
+   "old": "Architectural and Engineering Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_13072019",
+   "role": "ASSISTANT TO VICE PRESIDENT",
+   "old": "Personal Care Aides",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_15564893",
+   "role": "Carpenter Helper",
+   "old": "Helpers--Carpenters",
+   "new": "Helpers--Carpenters",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_15564893",
+   "role": "Construction helper",
+   "old": "Helpers, Construction Trades, All Other",
+   "new": "Construction Laborers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Co-owner/ founder",
+   "old": null,
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Associate Producer",
+   "old": "Producers and Directors",
+   "new": "Producers and Directors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Manager",
+   "old": "Art Directors",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Senior Marketing Specialist",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Writer",
+   "old": "Writers and Authors",
+   "new": "Writers and Authors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Marketing Specialist",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Manager",
+   "old": "Art Directors",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "staff writer",
+   "old": "Writers and Authors",
+   "new": "Writers and Authors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Writer/Producer",
+   "old": "Producers and Directors",
+   "new": "Producers and Directors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Owner",
+   "old": "Urologists",
+   "new": "Search Marketing Strategists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Manager",
+   "old": "Art Directors",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_16536141",
+   "role": "Interim Senior Digital Marketing Strategy Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19007667",
+   "role": "Catering Chef",
+   "old": "Food Service Managers",
+   "new": "Food Service Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19007667",
+   "role": "Line Cook",
+   "old": "Cooks, Fast Food",
+   "new": "Cooks, Restaurant",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19007667",
+   "role": "Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Food Service Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Production Manager",
+   "old": "Industrial Production Managers",
+   "new": "Industrial Production Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Department Supervisor/Planner",
+   "old": "First-Line Supervisors of Retail Sales Workers",
+   "new": "First-Line Supervisors of Production and Operating Workers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Manufacturing Engineer",
+   "old": "Manufacturing Engineers",
+   "new": "Manufacturing Engineers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Senior Manufacturing Project Engineer",
+   "old": "Manufacturing Engineers",
+   "new": "Manufacturing Engineers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Production Planner",
+   "old": "Logisticians",
+   "new": "Production, Planning, and Expediting Clerks",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Engineering Planning Manager",
+   "old": "Mining and Geological Engineers, Including Mining Safety Engineers",
+   "new": "Supply Chain Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19124258",
+   "role": "Production Supervisor",
+   "old": "Producers and Directors",
+   "new": "First-Line Supervisors of Production and Operating Workers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Loan Acquisitions Account Executive",
+   "old": "Advertising and Promotions Managers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "BPO Support Analyst",
+   "old": "Brokerage Clerks",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Retail Loan Officer",
+   "old": "Loan Officers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Loan Modification Underwriter",
+   "old": "Loan Officers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Risk Specialist",
+   "old": "Financial Risk Specialists",
+   "new": "Financial Risk Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Retail Mortgage Account Executive",
+   "old": "Advertising and Promotions Managers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Account Manager",
+   "old": "Advertising and Promotions Managers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Mortgage Refinance and Liquidations Manager",
+   "old": null,
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Loan Processor/Wholesale Account Executive",
+   "old": "Securities, Commodities, and Financial Services Sales Agents",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_19362586",
+   "role": "Account Executive",
+   "old": "Advertising and Promotions Managers",
+   "new": "Securities, Commodities, and Financial Services Sales Agents",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Owner/Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Real Estate Professional",
+   "old": "Real Estate Sales Agents",
+   "new": "Real Estate Sales Agents",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Real Estate Professional",
+   "old": "Real Estate Sales Agents",
+   "new": "Real Estate Sales Agents",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Barre Teacher",
+   "old": "Business Teachers, Postsecondary",
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Barre Teacher",
+   "old": "Business Teachers, Postsecondary",
+   "new": "Exercise Trainers and Group Fitness Instructors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "On-Call Substitute Teaching",
+   "old": "Teachers and Instructors, All Other",
+   "new": "Substitute Teachers, Short-Term",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Business development Associate",
+   "old": "Wind Energy Development Managers",
+   "new": "New Accounts Clerks",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Barre Teacher",
+   "old": "Business Teachers, Postsecondary",
+   "new": "Exercise Trainers and Group Fitness Instructors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20317319",
+   "role": "Ballet and Barre Instructor",
+   "old": "Health Education Specialists",
+   "new": "Self-Enrichment Teachers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Healthcare Unit Coordinator",
+   "old": "Medical Records Specialists",
+   "new": "Medical Records Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Certified Nursing Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Cardiac Cath Lab Administrative Assistant II",
+   "old": "Medical Secretaries and Administrative Assistants",
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Certified Nursing Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_21297521",
+   "role": "Senior Director",
+   "old": "Producers and Directors",
+   "new": "Architectural and Engineering Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_21297521",
+   "role": "Experience Manager",
+   "old": "Lodging Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_21297521",
+   "role": "Manager",
+   "old": "Art Directors",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_22855060",
+   "role": "Personal Trainer",
+   "old": "Athletic Trainers",
+   "new": "Exercise Trainers and Group Fitness Instructors",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28663949",
+   "role": "Owner/ Freelance Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28663949",
+   "role": "Senior Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28663949",
+   "role": "Owner / Freelance Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28897981",
+   "role": "Marine Science Technician, E-6",
+   "old": "Life, Physical, and Social Science Technicians, All Other",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28897981",
+   "role": "Office/Building Manager",
+   "old": "Facilities Managers",
+   "new": "Facilities Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28897981",
+   "role": "Database Intern",
+   "old": "Database Administrators",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28897981",
+   "role": "Information Technology Specialist (Web), GS-11",
+   "old": "Computer User Support Specialists",
+   "new": "Web Administrators",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28897981",
+   "role": "Computer Assistant, GS-5",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28897981",
+   "role": "Computer Department Intern",
+   "old": "General and Operations Managers",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_30083884",
+   "role": "Branch Office Manager / Business Development Manager",
+   "old": "Wind Energy Development Managers",
+   "new": "General and Operations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_30083884",
+   "role": "Consultant",
+   "old": "Artists and Related Workers, All Other",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_30083884",
+   "role": "Principal",
+   "old": null,
+   "new": "Architectural and Engineering Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_31948488",
+   "role": "Owner/Bookkeeper",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_31948488",
+   "role": "Accounting Technician",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_31948488",
+   "role": "Office Manager",
+   "old": "General and Operations Managers",
+   "new": "Administrative Services Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_31948488",
+   "role": "Finance Manager",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_33176873",
+   "role": "HR Director",
+   "old": "Producers and Directors",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_33176873",
+   "role": "HR Manager/Sr. Recruiter",
+   "old": "Human Resources Specialists",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_33176873",
+   "role": "HR Director",
+   "old": "Producers and Directors",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Sales Representative",
+   "old": "Retail Salespersons",
+   "new": "Retail Salespersons",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Customer Solution Specialist",
+   "old": "Public Relations Specialists",
+   "new": "Customer Service Representatives",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Substitute Teacher",
+   "old": "Teachers and Instructors, All Other",
+   "new": "Substitute Teachers, Short-Term",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Paraprofessional",
+   "old": "Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",
+   "new": "Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "LIBRARIAN ASSOCIATE",
+   "old": "Librarians and Media Collections Specialists",
+   "new": "Library Technicians",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Server",
+   "old": "Fast Food and Counter Workers",
+   "new": "Waiters and Waitresses",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Teacher",
+   "old": "Business Teachers, Postsecondary",
+   "new": "Elementary School Teachers, Except Special Education",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Sales Representative",
+   "old": "Retail Salespersons",
+   "new": "Retail Salespersons",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Barista",
+   "old": "Fast Food and Counter Workers",
+   "new": "Baristas",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_34745915",
+   "role": "Teacher",
+   "old": "Business Teachers, Postsecondary",
+   "new": "Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_35164503",
+   "role": "Senior Small Business Analyst/Consultant Manager",
+   "old": "Management Analysts",
+   "new": "Management Analysts",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_35164503",
+   "role": "Executive Director of Operations",
+   "old": "Chief Executives",
+   "new": "General and Operations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_35164503",
+   "role": "Management Consultant/Sales Executive",
+   "old": "Management Analysts",
+   "new": "Securities, Commodities, and Financial Services Sales Agents",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_46514339",
+   "role": "Office Administrator",
+   "old": "Executive Secretaries and Executive Administrative Assistants",
+   "new": "Administrative Services Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_46514339",
+   "role": "Area Manager",
+   "old": "General and Operations Managers",
+   "new": "General and Operations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_46514339",
+   "role": "Area Manager / Training Supervisor",
+   "old": "Training and Development Managers",
+   "new": "General and Operations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_46514339",
+   "role": "Jobs Coordinator / Estimator",
+   "old": "Insurance Appraisers, Auto Damage",
+   "new": "Managers, All Other",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_46514339",
+   "role": "District Manager Trainee",
+   "old": "General and Operations Managers",
+   "new": "General and Operations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_62994611",
+   "role": "Computer Engineer Intern",
+   "old": "Software Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_62994611",
+   "role": "Software Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_62994611",
+   "role": "Computer Engineer Intern",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_66226673",
+   "role": "Tow Truck Driver and Shop Hand",
+   "old": "Heavy and Tractor-Trailer Truck Drivers",
+   "new": "Light Truck Drivers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_66226673",
+   "role": "Audio/Visual Technician",
+   "old": "Audio and Video Technicians",
+   "new": "Audiovisual Equipment Installers and Repairers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_66226673",
+   "role": "Promoter and Event Coordinator",
+   "old": "Public Relations Specialists",
+   "new": "Meeting, Convention, and Event Planners",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_66226673",
+   "role": "Internship",
+   "old": "Educational, Guidance, and Career Counselors and Advisors",
+   "new": "Broadcast Technicians",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Principal Subcontracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Associate Buyer",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Subcontracts Administrator/Buyer",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Subcontracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Buyer",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Subcontracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Sales Agent",
+   "old": "Real Estate Sales Agents",
+   "new": "Real Estate Sales Agents",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_91197243",
+   "role": "SENIOR VICE PRESIDENT",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_91197243",
+   "role": "Account Executive",
+   "old": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_91197243",
+   "role": "PUBLIC RELATIONS MANAGER",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99416532",
+   "role": "Residential/ Commercial Painter",
+   "old": "Painters, Construction and Maintenance",
+   "new": "Painters, Construction and Maintenance",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99416532",
+   "role": "SPC/E-4 (P) - Ammunition Specialist",
+   "old": "Artillery and Missile Officers",
+   "new": "Explosives Workers, Ordnance Handling Experts, and Blasters",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99416532",
+   "role": "SPC/E-4(P) Promotable - Ammunition Specialist",
+   "old": "Artillery and Missile Officers",
+   "new": "Explosives Workers, Ordnance Handling Experts, and Blasters",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99416532",
+   "role": "SGT/E-5 Non-Commissioned Officer in Charge Brigade Mail Room",
+   "old": "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+   "new": "Mail Clerks and Mail Machine Operators, Except Postal Service",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Supplier Quality Manager Liaison Engineer",
+   "old": "Validation Engineers",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Supplier Quality Control Engineer",
+   "old": "Validation Engineers",
+   "new": "Validation Engineers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Supplier Quality control (Trainee)",
+   "old": "Validation Engineers",
+   "new": "Validation Engineers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Validation Engineer",
+   "old": "Software Quality Assurance Analysts and Testers",
+   "new": "Validation Engineers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Project Lead QA-QC Engineer",
+   "old": "Agricultural Engineers",
+   "new": "Quality Control Systems Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Supplier Quality Management Engineer",
+   "old": "Validation Engineers",
+   "new": "Quality Control Systems Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Purchasing Engineer",
+   "old": "Procurement Clerks",
+   "new": "Validation Engineers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Purchasing Engineer",
+   "old": "Procurement Clerks",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_99680385",
+   "role": "Consulting Engineer",
+   "old": "Water/Wastewater Engineers",
+   "new": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "how": "llm"
+  },
+  {
+   "cv": "demo_cvk_28897981",
+   "role": "Science Technician",
+   "old": "Life, Physical, and Social Science Technicians, All Other",
+   "new": "Life, Physical, and Social Science Technicians, All Other",
+   "how": "llm"
+  },
+  {
+   "cv": "demo_cvk_28897981",
+   "role": "Computer Department Intern 09/2008 to 06/2009",
+   "old": "General and Operations Managers",
+   "new": "Computer Occupations, All Other",
+   "how": "llm"
+  },
+  {
+   "cv": "demo_cvk_28897981",
+   "role": "Office/Building Manager 01/2005 to 10/2005",
+   "old": "Facilities Managers",
+   "new": "Facilities Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "demo_cvk_28897981",
+   "role": "downtime for classrooms. Company Name City , State Database ",
+   "old": null,
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "cv": "upload_922abb57307a",
+   "role": "Full-Stack Developer Intern, QSS Pvt. Ltd., India",
+   "old": "Software Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "cv": "upload_922abb57307a",
+   "role": "Web Developer Intern, Truechip Solutions Pvt. Ltd., India",
+   "old": "Architectural and Engineering Managers",
+   "new": "Computer Programmers",
+   "how": "llm"
+  },
+  {
+   "cv": "upload_e663391473e0",
+   "role": "Software Verification, Validation & Testing Portfolio",
+   "old": "Validation Engineers",
+   "new": "Software Quality Assurance Analysts and Testers",
+   "how": "llm"
+  },
+  {
+   "cv": "upload_e663391473e0",
+   "role": "Lights! Camera! Impact! \u2014 Movie Data Analytics",
+   "old": null,
+   "new": "Data Scientists",
+   "how": "llm"
+  },
+  {
+   "cv": "upload_e663391473e0",
+   "role": "Software Intern | JSW One Platforms Ltd.",
+   "old": "Computer Systems Engineers/Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  }
+ ],
+ "jobs": [
+  {
+   "job": "adz_5907939757",
+   "title": "Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "adz_5948114303",
+   "title": "AI Developer (React & Agentic Interfaces)",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "adz_5949119336",
+   "title": "Senior Software Engineer Hard Real-Time Embedded C++",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "adz_5974870181",
+   "title": "Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "adz_5977801357",
+   "title": "Full Stack Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "adz_5978292428",
+   "title": "Sr. Web Developer \u2013 React & Integrations",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_10998357",
+   "title": "Assistant Restaurant Manager",
+   "old": "Food Service Managers",
+   "new": "Food Service Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_196406165",
+   "title": "Mortgage Loan Coordinator",
+   "old": "Loan Officers",
+   "new": "Loan Interviewers and Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_2147609835",
+   "title": "Trade Review Principal",
+   "old": "Correspondence Clerks",
+   "new": "Financial and Investment Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3715436359",
+   "title": "Marketing Coordinator",
+   "old": null,
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3765433504",
+   "title": "Freelance",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3769551683",
+   "title": "Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3795156068",
+   "title": "ISSM",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3800989742",
+   "title": "Data Engineer/ETL",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3884430949",
+   "title": "Cloud DevOps Engineer",
+   "old": null,
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3884433564",
+   "title": "Instructor, Computer Information Technology",
+   "old": "Computer Science Teachers, Postsecondary",
+   "new": "Career/Technical Education Teachers, Postsecondary",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884437583",
+   "title": "Lead Teacher",
+   "old": "Business Teachers, Postsecondary",
+   "new": "Preschool Teachers, Except Special Education",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884437909",
+   "title": "Expert React Frontend Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884438495",
+   "title": "Junior Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884438760",
+   "title": "Production Planner",
+   "old": "Logisticians",
+   "new": "Production, Planning, and Expediting Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884441269",
+   "title": "Senior Client Accounting Specialist",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884442707",
+   "title": "Architectural Designer",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884806442",
+   "title": "QA/QE Lead",
+   "old": null,
+   "new": "Quality Control Systems Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884806509",
+   "title": "Nonprofit HR and Operations Manager",
+   "old": "General and Operations Managers",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884819675",
+   "title": "Marketing Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884823125",
+   "title": "Account Manager - General Line",
+   "old": "Advertising and Promotions Managers",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884829210",
+   "title": "Salesforce Developer (Clearance Eligible) Solution Specialist",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3884836308",
+   "title": "Marina Manager",
+   "old": "Entertainment and Recreation Managers, Except Gambling",
+   "new": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884897105",
+   "title": "Special Education Teacher",
+   "old": "Special Education Teachers, Preschool",
+   "new": "Special Education Teachers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884899912",
+   "title": "Family Engagement Associate",
+   "old": "Fundraising Managers",
+   "new": "Social and Human Service Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884919761",
+   "title": "Inside Sales Representative",
+   "old": "Insurance Sales Agents",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884923991",
+   "title": "Senior Consultant",
+   "old": "Artists and Related Workers, All Other",
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3884925055",
+   "title": "Senior Software Engineer (Wordpress)",
+   "old": "Software Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884927198",
+   "title": "Java/J2EE Senior Full Stack Developer with Spring Boot Experience",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3884927881",
+   "title": "AI/ML Developer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3884930434",
+   "title": "Unknown",
+   "old": null,
+   "new": "Marketing Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3885100261",
+   "title": "Digital Marketing Executive",
+   "old": null,
+   "new": "Marketing Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3885100599",
+   "title": "Commercial Roofer",
+   "old": "Roofers",
+   "new": "Roofers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885102359",
+   "title": "Domestic Violence Counselor",
+   "old": "Counselors, All Other",
+   "new": "Counselors, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885109767",
+   "title": "Front-end Web Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885109915",
+   "title": "Sales Representative",
+   "old": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885112190",
+   "title": "Carpenter",
+   "old": "Cabinetmakers and Bench Carpenters",
+   "new": "Carpenters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885115007",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Business Operations Specialists, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885365825",
+   "title": "Linux System Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885823916",
+   "title": "PC Technician",
+   "old": "Engineering Technologists and Technicians, Except Drafters, All Other",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885828263",
+   "title": "Special Loans - Administrative Assistant",
+   "old": null,
+   "new": "Mail Clerks and Mail Machine Operators, Except Postal Service",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3885841124",
+   "title": "Senior Software Test Engineer",
+   "old": null,
+   "new": "Software Quality Assurance Analysts and Testers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3885854571",
+   "title": "Systems Administrator",
+   "old": "Computer and Information Systems Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885855519",
+   "title": "Purchasing Manager",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886213402",
+   "title": "Robotics Test and Release Engineer (C++)",
+   "old": "Robotics Engineers",
+   "new": "Software Quality Assurance Analysts and Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886450064",
+   "title": "Summer Internship - Business Development Intern",
+   "old": "Wind Energy Development Managers",
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886459949",
+   "title": "Relationship Banker",
+   "old": "Securities, Commodities, and Financial Services Sales Agents",
+   "new": "Personal Financial Advisors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886477794",
+   "title": "Middle School Social Studies Teacher",
+   "old": "Middle School Teachers, Except Special and Career/Technical Education",
+   "new": "Special Education Teachers, Middle School",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886478951",
+   "title": "Junior Fullstack Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886488194",
+   "title": "Python Developer - W2 Contracts",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886823508",
+   "title": "Senior Software Engineer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3886823664",
+   "title": "Technical Lead",
+   "old": null,
+   "new": "Web Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3886825768",
+   "title": "Technical Lead",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3886827795",
+   "title": "Architect",
+   "old": "Architects, Except Landscape and Naval",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886877053",
+   "title": "Director, Digital Marketing and Engagement",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886879854",
+   "title": "Cloud Engineer",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3886880577",
+   "title": "Salesforce Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887109042",
+   "title": "Cybersecurity Lead Analyst",
+   "old": "Security Management Specialists",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887147359",
+   "title": "National Account Executive",
+   "old": "Advertising and Promotions Managers",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887475425",
+   "title": "Senior Sales Executive",
+   "old": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "new": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887478270",
+   "title": "Plant Manager",
+   "old": "Industrial Production Managers",
+   "new": "Industrial Production Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887485575",
+   "title": "Staff Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887486882",
+   "title": "Sous Chef",
+   "old": null,
+   "new": "Chefs and Head Cooks",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3887495294",
+   "title": "Junior Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887571883",
+   "title": "Salesforce Developer 100% Remote",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3887574649",
+   "title": "Chief Financial Officer (CFO)",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887599502",
+   "title": "Director, Ubuntu Desktop Engineering",
+   "old": "Engineers, All Other",
+   "new": "Computer and Information Systems Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887700946",
+   "title": "Estimator",
+   "old": "Insurance Appraisers, Auto Damage",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887701386",
+   "title": "Assistant Project Manager",
+   "old": "Executive Secretaries and Executive Administrative Assistants",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887702353",
+   "title": "Client Service Associate",
+   "old": "First-Line Supervisors of Non-Retail Sales Workers",
+   "new": "New Accounts Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887704157",
+   "title": "Hotline Advocate",
+   "old": "Social and Human Service Assistants",
+   "new": "Social and Human Service Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887712290",
+   "title": "TEACHER-SPECIAL EDUCATION",
+   "old": null,
+   "new": "Special Education Teachers, All Other",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3887716431",
+   "title": "Python Backend Software Engineer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887718727",
+   "title": "District Sales Manager",
+   "old": "Sales Managers",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887721401",
+   "title": "Information Security Analyst",
+   "old": "Information Security Analysts",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887835647",
+   "title": "Partner Development Specialist",
+   "old": "Training and Development Specialists",
+   "new": "Sales and Related Workers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887880844",
+   "title": "MISCELLANEOUS SHOPS SUPERVISOR II",
+   "old": "Metal Workers and Plastic Workers, All Other",
+   "new": "First-Line Supervisors of Production and Operating Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887886236",
+   "title": "Patient Care Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887894689",
+   "title": "Front Desk staff",
+   "old": "Hotel, Motel, and Resort Desk Clerks",
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887905793",
+   "title": "Financial Reporting Manager",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887909397",
+   "title": "Bartender",
+   "old": "Bartenders",
+   "new": "Bartenders",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887916037",
+   "title": "Community Relations Manager",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887927991",
+   "title": "Enterprise Sales Executive",
+   "old": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887935077",
+   "title": "Receiving/Mail/Stock Clerk / Part Time",
+   "old": null,
+   "new": "Shipping, Receiving, and Inventory Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888021932",
+   "title": "Nurse Manager",
+   "old": "Medical and Health Services Managers",
+   "new": "Medical and Health Services Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888026206",
+   "title": "Full Stack Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888028978",
+   "title": "Assistant Store Leader",
+   "old": null,
+   "new": "First-Line Supervisors of Retail Sales Workers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3888030129",
+   "title": "Director of Investment Management & Corporate Public Relations",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888032410",
+   "title": "Content Writer",
+   "old": "Writers and Authors",
+   "new": "Writers and Authors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888033396",
+   "title": "PHP Full Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888065992",
+   "title": "Social Media Marketing Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888416656",
+   "title": "Cashier",
+   "old": "Cashiers",
+   "new": "Cashiers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888473986",
+   "title": "System Technology Specialist",
+   "old": "Electrical and Electronic Engineering Technologists and Technicians",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888488412",
+   "title": "Sales Development Representative",
+   "old": null,
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3888937326",
+   "title": "Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888937330",
+   "title": "Senior Project Engineer/Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Water/Wastewater Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888939626",
+   "title": "Information Technology Support Specialist",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888946054",
+   "title": "Vice President of Product Marketing",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888956175",
+   "title": "Unknown",
+   "old": null,
+   "new": "Information Security Analysts",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3888967235",
+   "title": "Clinical Applications Support Analyst - Interoperability/One Chart Release",
+   "old": null,
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888975764",
+   "title": "Full Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889012828",
+   "title": "SEO Analyst",
+   "old": "Cost Estimators",
+   "new": "Search Marketing Strategists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889106575",
+   "title": "Sales and Service Expert",
+   "old": null,
+   "new": "Customer Service Representatives",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3889112339",
+   "title": "Construction Project Manager",
+   "old": "Construction Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889119971",
+   "title": "SR FACILITIES CONSTRUCTION PROJECT MANAGER - AMERICA'S REGION",
+   "old": "Facilities Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889132611",
+   "title": "Graphic Designer (Packaging)",
+   "old": null,
+   "new": "Graphic Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889225822",
+   "title": "tech lead (tech co-founder)",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889260881",
+   "title": "Cashier",
+   "old": "Cashiers",
+   "new": "Cashiers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889278703",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889280965",
+   "title": "Manager, Store Planning - DT",
+   "old": null,
+   "new": "Urban and Regional Planners",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889281551",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889288377",
+   "title": "Maintenance Repairman 2",
+   "old": "Industrial Machinery Mechanics",
+   "new": "Maintenance and Repair Workers, General",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889414918",
+   "title": "Sexual Assault Prevention and Response (VICT ADV) (SAR WF) (Title 5)",
+   "old": "Clinical and Counseling Psychologists",
+   "new": "Social Workers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889488827",
+   "title": "Senior Cisco Unified Communications Engineer",
+   "old": "Telecommunications Engineering Specialists",
+   "new": "Telecommunications Engineering Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889499579",
+   "title": "Mid-Level Interior Architect",
+   "old": "Architects, Except Landscape and Naval",
+   "new": "Architects, Except Landscape and Naval",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889771243",
+   "title": "Business Development Manager - Business Travel/Corporate Housing",
+   "old": null,
+   "new": "Sales Engineers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3889772430",
+   "title": "Marketing And Public Relations Specialist",
+   "old": null,
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3889774140",
+   "title": "Python Developer - Sr",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889777036",
+   "title": "Senior Account Executive",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3890889788",
+   "title": "Elementary Teacher",
+   "old": "Elementary School Teachers, Except Special Education",
+   "new": "Elementary School Teachers, Except Special Education",
+   "how": "llm"
+  },
+  {
+   "job": "job_3890891602",
+   "title": "Senior TypeScript Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3890891612",
+   "title": "Drupal Developer",
+   "old": "Database Architects",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3890892430",
+   "title": "Middle School Social Studies Teacher",
+   "old": null,
+   "new": "Middle School Teachers, Except Special and Career/Technical Education",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891009627",
+   "title": "Data Engineer",
+   "old": "Database Administrators",
+   "new": "Data Warehousing Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891010597",
+   "title": "Regional Human Resources and Talent Acquisition Leader",
+   "old": null,
+   "new": "Human Resources Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891040085",
+   "title": "Project Accountant",
+   "old": null,
+   "new": "Accountants and Auditors",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891045558",
+   "title": "Senior Manufacturing Engineer",
+   "old": "Manufacturing Engineers",
+   "new": "Manufacturing Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891046124",
+   "title": "Material Receiving Inspector",
+   "old": "Weighers, Measurers, Checkers, and Samplers, Recordkeeping",
+   "new": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891059046",
+   "title": "Trade Application Developer/ C# Dot Net Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891068832",
+   "title": "Accounting Manager",
+   "old": "Financial Managers",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891069823",
+   "title": "HR Director",
+   "old": "Producers and Directors",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891073340",
+   "title": "Supervisor, Manufacturing Maintenance - Night Shift",
+   "old": null,
+   "new": "First-Line Supervisors of Production and Operating Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891073652",
+   "title": "Unknown",
+   "old": null,
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891073914",
+   "title": "Assistant Property Manager",
+   "old": "Property, Real Estate, and Community Association Managers",
+   "new": "Property, Real Estate, and Community Association Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891075669",
+   "title": "Boomi Integration Specialist",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891076399",
+   "title": "CAD Drafter",
+   "old": "Mechanical Drafters",
+   "new": "Mechanical Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891076754",
+   "title": "Social Worker",
+   "old": "Child, Family, and School Social Workers",
+   "new": "Child, Family, and School Social Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891076767",
+   "title": "Director of Acquisitions",
+   "old": "Human Resources Managers",
+   "new": "Investment Fund Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891077698",
+   "title": "Bookkeeper",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891077810",
+   "title": "Unknown",
+   "old": null,
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891078292",
+   "title": "Senior Executive Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891080244",
+   "title": "React Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891092986",
+   "title": "Supplier QA Supervisor",
+   "old": null,
+   "new": "Purchasing Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891255623",
+   "title": "Senior Computer Vision / Machine Learning Engineer",
+   "old": "Computer and Information Research Scientists",
+   "new": "Computer and Information Research Scientists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891257814",
+   "title": "Line Cook III",
+   "old": "Cooks, Fast Food",
+   "new": "Cooks, Restaurant",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891267115",
+   "title": "Personal Trainer",
+   "old": "Athletic Trainers",
+   "new": "Exercise Trainers and Group Fitness Instructors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891268642",
+   "title": "Oracle Application Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891270862",
+   "title": "Public Relations Associate",
+   "old": null,
+   "new": "Public Relations Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891273414",
+   "title": "Automated Newscast Director",
+   "old": "Producers and Directors",
+   "new": "Producers and Directors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891279294",
+   "title": "Certified Nursing Assistant (C N A)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891293159",
+   "title": "Nurse Practitioner or Physician Assistant",
+   "old": "Nurse Practitioners",
+   "new": "Nurse Practitioners",
+   "how": "llm"
+  },
+  {
+   "job": "job_3892917093",
+   "title": "Human Resources and Equity Director (HRED)",
+   "old": "Human Resources Managers",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894204917",
+   "title": "Java Software Engineer - Mid Level",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894207804",
+   "title": "Python Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894215078",
+   "title": "Senior Estimator",
+   "old": "Cost Estimators",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894273294",
+   "title": "Account Executive",
+   "old": "Advertising and Promotions Managers",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894273575",
+   "title": "Desktop Support Administrator - Wi-Fi Protected Setup (WPS)",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894283850",
+   "title": "QA Documentation Specialist/QC Laboratory Tech",
+   "old": "Document Management Specialists",
+   "new": "Technical Writers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894284807",
+   "title": "Android Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894286035",
+   "title": "Backup Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Web Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894287028",
+   "title": "Automation Engineer",
+   "old": "Electrical Engineers",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894287112",
+   "title": "Paralegal Supervisor",
+   "old": "Paralegals and Legal Assistants",
+   "new": "Paralegals and Legal Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894400248",
+   "title": "Adjunct - Graphic Design/3D & Animation",
+   "old": "Art, Drama, and Music Teachers, Postsecondary",
+   "new": "Art, Drama, and Music Teachers, Postsecondary",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894560876",
+   "title": "PC/Field Technician",
+   "old": "Civil Engineering Technologists and Technicians",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894580810",
+   "title": "Applied Researcher \u2013 Machine Learning",
+   "old": "Computer and Information Research Scientists",
+   "new": "Computer and Information Research Scientists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894591167",
+   "title": "Enterprise Integration Manager (EIM)",
+   "old": "Computer Systems Analysts",
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894866836",
+   "title": "Sr Backend Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894874816",
+   "title": "Project Manager (IT)",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894876688",
+   "title": "Sr. Engagement Manager",
+   "old": "Fundraising Managers",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894878017",
+   "title": "Help Desk Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894879444",
+   "title": ".NET Full Stack Developer/Technical Lead",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894896381",
+   "title": "Mortgage Processor",
+   "old": "Loan Interviewers and Clerks",
+   "new": "Loan Interviewers and Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894908177",
+   "title": "Education Specialist",
+   "old": "Health Education Specialists",
+   "new": "Instructional Coordinators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894913634",
+   "title": "Data Center / System Engineer (Nutanix)",
+   "old": "Nuclear Engineers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894980127",
+   "title": "Senior Account Executive",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894996709",
+   "title": "Fullstack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894996733",
+   "title": "Bookkeeper",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894996843",
+   "title": "Senior Solutions Architect",
+   "old": "Computer Network Architects",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895202163",
+   "title": "Web Content Manager",
+   "old": "Web Administrators",
+   "new": "Web Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895209346",
+   "title": "Senior Architectural Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Architectural and Engineering Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895219684",
+   "title": "Junior Estimator",
+   "old": "Insurance Appraisers, Auto Damage",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895227365",
+   "title": "Enterprise Support IT Technician II",
+   "old": null,
+   "new": "Computer User Support Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3895271703",
+   "title": "Service Hub Material Coordinator",
+   "old": "Logisticians",
+   "new": "Logisticians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895271718",
+   "title": "Direct Support Assistant (NY HELPS)",
+   "old": null,
+   "new": "Personal Care Aides",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895508233",
+   "title": "Document Control Specialist",
+   "old": "Document Management Specialists",
+   "new": "Document Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895518938",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895527408",
+   "title": "Manager, Production Control",
+   "old": "Industrial Production Managers",
+   "new": "Supply Chain Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895528491",
+   "title": "Deal Desk Analyst",
+   "old": "Computer User Support Specialists",
+   "new": "Management Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895530200",
+   "title": "Senior Project Engineer - TFS",
+   "old": "Agricultural Engineers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895561419",
+   "title": "Sr Java Developer",
+   "old": "Computer Programmers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895570410",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Business Operations Specialists, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895593832",
+   "title": "Ironworker/ Steel Erection",
+   "old": "Reinforcing Iron and Rebar Workers",
+   "new": "Structural Iron and Steel Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895596136",
+   "title": "Front-End Drupal Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895599319",
+   "title": "Sales & Service Overnight (SSO)",
+   "old": "Stockers and Order Fillers",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895800081",
+   "title": "Digital Content Coordinator",
+   "old": "Proofreaders and Copy Markers",
+   "new": "Search Marketing Strategists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895813045",
+   "title": "Lead Penetration Tester",
+   "old": "Penetration Testers",
+   "new": "Penetration Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3895814402",
+   "title": "Editor",
+   "old": "Film and Video Editors",
+   "new": "Editors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898136518",
+   "title": "Senior Investment Analyst - Commercial Real Estate Finance",
+   "old": "Financial and Investment Analysts",
+   "new": "Financial and Investment Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898155817",
+   "title": "Email Marketing Manager",
+   "old": null,
+   "new": "Marketing Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3898157518",
+   "title": "Senior Android Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898159320",
+   "title": "Senior Corporate Accounting and Reporting Manager",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898160497",
+   "title": "Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898160712",
+   "title": "Cloud Deployment Engineer",
+   "old": "Radio Frequency Identification Device Specialists",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898161196",
+   "title": "Unknown",
+   "old": null,
+   "new": "Customer Service Representatives",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3898161370",
+   "title": "Health and Wellness Coach",
+   "old": "Fitness and Wellness Coordinators",
+   "new": "Health Education Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898161410",
+   "title": "Node.js/ Angular Developer (MEAN)",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898162306",
+   "title": "Sales Development Representative",
+   "old": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "new": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898162999",
+   "title": "Supplier Quality Engineer II",
+   "old": "Validation Engineers",
+   "new": "Validation Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898166778",
+   "title": "Drafter II, III / Designer I, II",
+   "old": "Mechanical Drafters",
+   "new": "Mechanical Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898167903",
+   "title": "PROJECT MANAGER",
+   "old": "Architectural and Engineering Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898168088",
+   "title": "Sr. Marketing Manager for the Americas",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898168698",
+   "title": "Branch Manager",
+   "old": "Financial Managers",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898168823",
+   "title": "Senior Fullstack Java Developer",
+   "old": "Computer Programmers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898169031",
+   "title": "Technical Project Manager (Automotive)",
+   "old": null,
+   "new": "Information Technology Project Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3898169113",
+   "title": "Data Center Technician",
+   "old": "Computer Occupations, All Other",
+   "new": "Computer Network Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898172671",
+   "title": "Patient Care Technician",
+   "old": "Health Technologists and Technicians, All Other",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898174418",
+   "title": "Client Experience Coordinator",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3898174623",
+   "title": "Ecommerce Manager",
+   "old": "Online Merchants",
+   "new": "Online Merchants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898175011",
+   "title": "Architect",
+   "old": "Architects, Except Landscape and Naval",
+   "new": "Architects, Except Landscape and Naval",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898182038",
+   "title": "General Manager",
+   "old": "Farmers, Ranchers, and Other Agricultural Managers",
+   "new": "General and Operations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899517234",
+   "title": "Operations Manager",
+   "old": "General and Operations Managers",
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899521919",
+   "title": "Purchasing Coordinator - $70-80k",
+   "old": null,
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3899521963",
+   "title": "Administrator Position",
+   "old": "Executive Secretaries and Executive Administrative Assistants",
+   "new": "Executive Secretaries and Executive Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899522698",
+   "title": "Desktop Support/ End-User Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899523856",
+   "title": "Senior Linux System Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899524078",
+   "title": "OSS/COTS Compliance Consultant",
+   "old": "Compliance Officers",
+   "new": "Security Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899524322",
+   "title": "Desktop Support/ End-User Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899524868",
+   "title": "System Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899526186",
+   "title": "Operations Supervisor (Management Training Program)",
+   "old": null,
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899526564",
+   "title": "Javascript Developer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3899527635",
+   "title": "Personnel Security Specialist",
+   "old": null,
+   "new": "Security Management Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3899528550",
+   "title": "Loan Operations Specialist",
+   "old": "Loan Interviewers and Clerks",
+   "new": "Loan Interviewers and Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899531230",
+   "title": "Data Center Construction Project Manager with Cost Estimation Focus",
+   "old": "Construction Managers",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899532613",
+   "title": "System administrator (Linux)",
+   "old": "Administrative Services Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899534491",
+   "title": "Senior Estimator",
+   "old": "Insurance Appraisers, Auto Damage",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899536251",
+   "title": "Senior IT Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899537649",
+   "title": "Senior .Net Application Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899538770",
+   "title": "Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899541381",
+   "title": "Branch Manager",
+   "old": "Financial Managers",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899542003",
+   "title": "AP Accountant",
+   "old": null,
+   "new": "Accountants and Auditors",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3899542044",
+   "title": "Construction Design Consultant (DC)",
+   "old": "Instructional Coordinators",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899542547",
+   "title": "Manager of Materials",
+   "old": "Purchasing Managers",
+   "new": "Supply Chain Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899544347",
+   "title": "Database Administrator (SQL, Sybase) (local to MI, OH or IN)",
+   "old": null,
+   "new": "Database Administrators",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3900072805",
+   "title": "Carpenter",
+   "old": "Cabinetmakers and Bench Carpenters",
+   "new": "Carpenters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900074174",
+   "title": "Associate Director of Contracts and Procurement Strategy",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900074466",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3900078174",
+   "title": "Industrial Helper Scaffold Builder 2",
+   "old": "Carpenters",
+   "new": "Construction Laborers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900079260",
+   "title": "Chief Financial Officer",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900081604",
+   "title": "Sous Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900082970",
+   "title": "Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900084007",
+   "title": "Sr. System Administrator",
+   "old": null,
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3900084963",
+   "title": "Service Desk Analyst",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900085987",
+   "title": "Pediatric Allergist-Immunologist",
+   "old": "Allergists and Immunologists",
+   "new": "Allergists and Immunologists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900085988",
+   "title": "Student Outreach Coordinator",
+   "old": "Public Relations Managers",
+   "new": "Education Administrators, Postsecondary",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900939914",
+   "title": "Database Administrator",
+   "old": "Database Administrators",
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900941677",
+   "title": "Audio Visual Lead Technician",
+   "old": "Electronics Engineers, Except Computer",
+   "new": "Audiovisual Equipment Installers and Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900941785",
+   "title": "Cloud DBA (Postgres with Terraform)",
+   "old": null,
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3900942908",
+   "title": "GIS Specialist",
+   "old": "Mixing and Blending Machine Setters, Operators, and Tenders",
+   "new": "Geographic Information Systems Technologists and Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900943281",
+   "title": "Roofing Consultant",
+   "old": "Roofers",
+   "new": "Construction and Building Inspectors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900943982",
+   "title": "Collateral Specialist (CS) Hybrid",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Credit Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900951589",
+   "title": "Senior Java Developer",
+   "old": "Computer Programmers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900951879",
+   "title": "Senior Project Manager- Development Services",
+   "old": "Landscape Architects",
+   "new": "Landscape Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900953259",
+   "title": "Area Sales Manager",
+   "old": "Sales Managers",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900956390",
+   "title": "Project Manager II",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900963349",
+   "title": "Geographic Information System (GIS) Technician",
+   "old": "Hydrologic Technicians",
+   "new": "Geographic Information Systems Technologists and Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900963549",
+   "title": "Conventional Underwriter",
+   "old": "Insurance Underwriters",
+   "new": "Insurance Underwriters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900964412",
+   "title": "Subcontract Administrator \u2013 Proposal Specialist, Sr.",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900965001",
+   "title": "DevOps Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900975657",
+   "title": "Transitions Specialist",
+   "old": "Educational, Guidance, and Career Counselors and Advisors",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900977836",
+   "title": "Network and Telecomm Customer Support",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900981994",
+   "title": "Coordinator, Streaming Content",
+   "old": "Proofreaders and Copy Markers",
+   "new": "Media Programming Directors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900984295",
+   "title": "Programmer Analyst .NET Core",
+   "old": "Computer Programmers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900985028",
+   "title": "Sr Accounts Receivable Analyst",
+   "old": "First-Line Supervisors of Office and Administrative Support Workers",
+   "new": "Bill and Account Collectors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901176399",
+   "title": "Project Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901181072",
+   "title": "Clinical Support",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901343703",
+   "title": "Sr. Human Resource Business Partner",
+   "old": "Human Resources Specialists",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901344600",
+   "title": "Project Manager \u2013 II",
+   "old": "Architectural and Engineering Managers",
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901344871",
+   "title": "Bookkeeper",
+   "old": "Bookkeeping, Accounting, and Auditing Clerks",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901345940",
+   "title": "3D Rendering Artist",
+   "old": "Graphic Designers",
+   "new": "Graphic Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901349132",
+   "title": "Senior Java Back-End Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901349336",
+   "title": "Autosys Administration",
+   "old": "Office Clerks, General",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901350880",
+   "title": "Maritime Robotics Systems Engineer",
+   "old": "Robotics Engineers",
+   "new": "Robotics Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901351253",
+   "title": "Calibration Technician",
+   "old": "Electro-Mechanical and Mechatronics Technologists and Technicians",
+   "new": "Calibration Technologists and Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901352267",
+   "title": "Lab Assistant",
+   "old": "Physical Therapist Assistants",
+   "new": "Environmental Science and Protection Technicians, Including Health",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901352781",
+   "title": "Program Enterprise Agile Coach - Consultant",
+   "old": null,
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901354865",
+   "title": "Mid-Level Drupal Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Web Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901355194",
+   "title": "Accounting Manager",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901356144",
+   "title": "PHP Full-Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901360128",
+   "title": "Hotel Sales Manager",
+   "old": "Sales Managers",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901361887",
+   "title": "Software engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901370757",
+   "title": "Senior Java Architect",
+   "old": "Computer Programmers",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901372685",
+   "title": "Unknown",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901374594",
+   "title": "Mobile Application Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901375215",
+   "title": "Technical Analyst",
+   "old": "Computer Systems Analysts",
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901389507",
+   "title": "IT Support Technician",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901390193",
+   "title": "Information Security Analyst",
+   "old": "Information Security Analysts",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901390810",
+   "title": "Project Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901393461",
+   "title": "Technology Device Specialist",
+   "old": "Instructional Coordinators",
+   "new": "Shipping, Receiving, and Inventory Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901395542",
+   "title": "Healthcare Inventory Technician",
+   "old": "Production, Planning, and Expediting Clerks",
+   "new": "Shipping, Receiving, and Inventory Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901396010",
+   "title": "Design Engineer (DE)",
+   "old": "Aerospace Engineers",
+   "new": "Mechanical Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901460828",
+   "title": "Audio Visual (AV) Maintenance Technician - Tier 2",
+   "old": "Highway Maintenance Workers",
+   "new": "Audiovisual Equipment Installers and Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901476321",
+   "title": "Sr. Director/VP, Climate Tech PR",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901564176",
+   "title": "Database Administrator",
+   "old": "Database Administrators",
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901628438",
+   "title": "Oracle IT Programmer",
+   "old": null,
+   "new": "Computer Programmers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901629131",
+   "title": "Cook",
+   "old": "Chefs and Head Cooks",
+   "new": "Food Service Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901635802",
+   "title": "Program Analyst",
+   "old": "Management Analysts",
+   "new": "Management Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901638155",
+   "title": "Unknown",
+   "old": null,
+   "new": "Child, Family, and School Social Workers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901640114",
+   "title": "Labor & Employment Associate",
+   "old": "Human Resources Assistants, Except Payroll and Timekeeping",
+   "new": "Lawyers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901643523",
+   "title": "Senior Backend Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901654418",
+   "title": "Staff Accountant",
+   "old": null,
+   "new": "Accountants and Auditors",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901654662",
+   "title": "Service Technician \u2013 Level I II III",
+   "old": "Septic Tank Servicers and Sewer Pipe Cleaners",
+   "new": "Electro-Mechanical and Mechatronics Technologists and Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901667922",
+   "title": "Event Services Technician",
+   "old": "Audio and Video Technicians",
+   "new": "Audio and Video Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901673392",
+   "title": "Python Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901678468",
+   "title": "Unknown",
+   "old": null,
+   "new": "Maintenance and Repair Workers, General",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901691064",
+   "title": "Director of Procurement",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901691670",
+   "title": "2024-27 Daniel F. and Ada L. Rice Foundation Fellow",
+   "old": null,
+   "new": "Anthropologists and Archeologists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901694879",
+   "title": "FINANCIAL ANALYST",
+   "old": null,
+   "new": "Financial and Investment Analysts",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901697750",
+   "title": "Medical Assistant",
+   "old": "Medical Assistants",
+   "new": "Medical Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901699523",
+   "title": "Java developer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901933164",
+   "title": "Business Development Manager",
+   "old": "Wind Energy Development Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901935965",
+   "title": "Sr. Technical Project Manager",
+   "old": "Information Technology Project Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901936575",
+   "title": "Programmer",
+   "old": "Computer Programmers",
+   "new": "Computer Programmers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901937782",
+   "title": "Senior AWS Engineer",
+   "old": "Logistics Engineers",
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3901939582",
+   "title": "Loan Officer",
+   "old": "Loan Officers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901940214",
+   "title": "entry-level designer",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901940346",
+   "title": "Recruiter",
+   "old": "Human Resources Specialists",
+   "new": "Human Resources Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901942018",
+   "title": "mainframe Database Administrator",
+   "old": null,
+   "new": "Database Administrators",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901942054",
+   "title": "Service Desk Analyst",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901942172",
+   "title": "Sr. Security Engineer",
+   "old": "Security Management Specialists",
+   "new": "Information Security Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901944021",
+   "title": "Proactive Research Business Analyst - Roseville, CA",
+   "old": null,
+   "new": "Business Intelligence Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901944746",
+   "title": "Modern Platform Engineer",
+   "old": "Computer Systems Engineers/Architects",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901945028",
+   "title": "SEO Specialist",
+   "old": "Mixing and Blending Machine Setters, Operators, and Tenders",
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3901945232",
+   "title": "Python or Node.js Developer - AWS APIs Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901946159",
+   "title": "Digital Designer",
+   "old": "Web and Digital Interface Designers",
+   "new": "Web and Digital Interface Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901947011",
+   "title": "Web Designer",
+   "old": "Web and Digital Interface Designers",
+   "new": "Web and Digital Interface Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901947133",
+   "title": "Quality Assurance Automation Engineer",
+   "old": "Software Quality Assurance Analysts and Testers",
+   "new": "Software Quality Assurance Analysts and Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901949285",
+   "title": "Systems Administrator",
+   "old": null,
+   "new": "Computer User Support Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901949698",
+   "title": "Cyber Security Engineer",
+   "old": "Penetration Testers",
+   "new": "Information Security Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901950079",
+   "title": "Distribution Center Supervisor",
+   "old": "Transportation, Storage, and Distribution Managers",
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901951014",
+   "title": "Scientist II",
+   "old": "Computer and Information Research Scientists",
+   "new": "Histology Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901952530",
+   "title": "LS Software Engineer 1",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901953535",
+   "title": "Full Stack Data Engineer / Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901953549",
+   "title": "Data Engineer",
+   "old": "Database Administrators",
+   "new": "Data Warehousing Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901955013",
+   "title": "Registered Nurse",
+   "old": "Registered Nurses",
+   "new": "Registered Nurses",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901955864",
+   "title": "General Warehouse",
+   "old": "Laborers and Freight, Stock, and Material Movers, Hand",
+   "new": "Stockers and Order Fillers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901960538",
+   "title": "Lead Software Engineer, Application Administrator, SIS",
+   "old": "Software Developers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901960641",
+   "title": "Radio Announcer",
+   "old": null,
+   "new": "Broadcast Announcers and Radio Disc Jockeys",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901961079",
+   "title": "Java Full Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901961249",
+   "title": "Budget Coordinator \u2013 TCU Press, Part Time",
+   "old": "Budget Analysts",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901964493",
+   "title": "Buyer",
+   "old": null,
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901964903",
+   "title": "Casual hire, part time, Intensive English Program instructor",
+   "old": null,
+   "new": "Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901976393",
+   "title": "Director of the Distribution Center",
+   "old": "Transportation, Storage, and Distribution Managers",
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901980099",
+   "title": "Manufacturing Engineer",
+   "old": "Manufacturing Engineers",
+   "new": "Manufacturing Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901983526",
+   "title": "Data Science Intern",
+   "old": "Data Scientists",
+   "new": "Data Scientists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901985473",
+   "title": "Pharmacy Technician",
+   "old": "Pharmacy Technicians",
+   "new": "Pharmacy Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901986469",
+   "title": "Financial Due Diligence & Advisory Senior Associate",
+   "old": null,
+   "new": "Financial and Investment Analysts",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901986487",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3901989980",
+   "title": "Public Relations Intern",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901991574",
+   "title": "Systems Administrator",
+   "old": "Computer and Information Systems Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901994781",
+   "title": "Advisor, Corporate Reputation (Local Hybrid/ Non-Local Remote)",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901995290",
+   "title": "Registered Dietitian/Nutritionist",
+   "old": null,
+   "new": "Dietitians and Nutritionists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902310200",
+   "title": "Senior Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902320958",
+   "title": "Logistics & Continuous Improvement Manager",
+   "old": "Industrial Engineers",
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902321164",
+   "title": "Brow Waxing Expert",
+   "old": "Skincare Specialists",
+   "new": "Skincare Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902339905",
+   "title": "Cyber Security Analyst / Business Analyst",
+   "old": "Information Security Analysts",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902340894",
+   "title": "Senior Java Backend Engineer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902343728",
+   "title": "Sr Analyst- Treasury",
+   "old": null,
+   "new": "Financial and Investment Analysts",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902347356",
+   "title": "Senior SubContracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902347679",
+   "title": "Interior Designer Selections Coordinator",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902347948",
+   "title": "Design Engineer",
+   "old": "Aerospace Engineers",
+   "new": "Audio and Video Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902348246",
+   "title": "Accounts Payable Payroll",
+   "old": null,
+   "new": "Accountants and Auditors",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902349284",
+   "title": "AEM (Backend) Lead",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902349712",
+   "title": "Cyber Security Detection & Response Analyst",
+   "old": null,
+   "new": "Penetration Testers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902350065",
+   "title": "Commercial Construction Project Manager",
+   "old": "Construction Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902350727",
+   "title": "Python full stack Developers",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902350740",
+   "title": "Senior Oracle Database Administrator",
+   "old": "Database Administrators",
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902352292",
+   "title": "Global Social Media Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902354410",
+   "title": "Senior Java Developer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902356128",
+   "title": "Chief Human Resource Officer (CHRO)",
+   "old": "Fish and Game Wardens",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902357112",
+   "title": "Machine Learning Team Leader",
+   "old": "Managers, All Other",
+   "new": "Computer and Information Research Scientists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902358180",
+   "title": "Informatica Admin",
+   "old": null,
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902358712",
+   "title": "Unknown",
+   "old": null,
+   "new": "Registered Nurses",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902360009",
+   "title": "Audio-Visual Installation Technician",
+   "old": "Library Technicians",
+   "new": "Audiovisual Equipment Installers and Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902360939",
+   "title": "Enterprise Application Analyst 3",
+   "old": "Software Developers",
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902365202",
+   "title": "FedRAMP Cloud Security Analyst",
+   "old": "Security Managers",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902368695",
+   "title": "Sr QA Automation Engineer",
+   "old": "Electrical Engineers",
+   "new": "Software Quality Assurance Analysts and Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902680026",
+   "title": "Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902743846",
+   "title": "Server Hardware Technician",
+   "old": "Computer, Automated Teller, and Office Machine Repairers",
+   "new": "Computer, Automated Teller, and Office Machine Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902751805",
+   "title": "Relationship Manager",
+   "old": "Public Relations Managers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902753078",
+   "title": "Sr. Process Engineer",
+   "old": "Bioengineers and Biomedical Engineers",
+   "new": "Chemical Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902755240",
+   "title": "Cyber Analyst, Journeyman",
+   "old": "Gas Compressor and Gas Pumping Station Operators",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902756830",
+   "title": "ServiceNow Sr Programmer Analyst (ServiceNow Developer)",
+   "old": "Computer Programmers",
+   "new": "Computer Programmers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902757396",
+   "title": "Subcontract Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902759574",
+   "title": "Executive Desktop Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902760203",
+   "title": "Personal Trainer",
+   "old": "Athletic Trainers",
+   "new": "Exercise Trainers and Group Fitness Instructors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902760329",
+   "title": "Civil Construction Project Manager",
+   "old": "Construction Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902782961",
+   "title": "Certified Nursing Assistant (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902784759",
+   "title": "Senior Manager, Product Management",
+   "old": "Marketing Managers",
+   "new": "Computer and Information Systems Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902789354",
+   "title": "Sous Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902792195",
+   "title": "Senior Linux Engineer",
+   "old": "Logistics Engineers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902807539",
+   "title": "Director, Engagement Strategy",
+   "old": "Fundraising Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902809158",
+   "title": "Manufacturing Engineering Manager",
+   "old": "Manufacturing Engineers",
+   "new": "Architectural and Engineering Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902812760",
+   "title": "Sous Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902830756",
+   "title": "Production Manager",
+   "old": "Industrial Production Managers",
+   "new": "First-Line Supervisors of Production and Operating Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902831418",
+   "title": "Sales Manager",
+   "old": "Sales Managers",
+   "new": "First-Line Supervisors of Retail Sales Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902832761",
+   "title": "Logistics Center Site Leader",
+   "old": "Transportation, Storage, and Distribution Managers",
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902833833",
+   "title": "Industrial Engineer",
+   "old": "Industrial Engineers",
+   "new": "Industrial Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902834350",
+   "title": "Strategic Global Human Resource Business Partner",
+   "old": "Human Resources Specialists",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902835482",
+   "title": "Accounting Manager",
+   "old": "Financial Managers",
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902835525",
+   "title": "Business Development Analyst",
+   "old": "Management Analysts",
+   "new": "Sales and Related Workers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902845603",
+   "title": "Real Estate Salesperson",
+   "old": "Real Estate Sales Agents",
+   "new": "Real Estate Sales Agents",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902848170",
+   "title": "Certified Nursing Assistant (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902849395",
+   "title": "Accountant & Office Manager",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902850167",
+   "title": "Sr. IT Security Engineer Architect",
+   "old": "Penetration Testers",
+   "new": "Information Security Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902861418",
+   "title": "IT Security Analyst",
+   "old": "Security Management Specialists",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902862927",
+   "title": "Vice President, Integrated Solutions Executive",
+   "old": "Sustainability Specialists",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902863637",
+   "title": "Care Transition Coordinator",
+   "old": "Medical and Health Services Managers",
+   "new": "Insurance Sales Agents",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902864828",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3902866550",
+   "title": "CBA Aircraft Mechanic (DEPOT- Power Plants) (ISR)- T45 Kingsville, TX",
+   "old": null,
+   "new": "Aircraft Mechanics and Service Technicians",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902867126",
+   "title": "Unknown",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902867452",
+   "title": "Chef Manager",
+   "old": "Food Service Managers",
+   "new": "Food Service Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902867546",
+   "title": "Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902867662",
+   "title": "Construction Project Manager",
+   "old": null,
+   "new": "Construction Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902868126",
+   "title": "Director of Global Communications",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902869099",
+   "title": "Part-Time Talk Show Host",
+   "old": "Broadcast Announcers and Radio Disc Jockeys",
+   "new": "Broadcast Announcers and Radio Disc Jockeys",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902873013",
+   "title": "Full Stack Software Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902877481",
+   "title": "Accounting Administrator",
+   "old": "First-Line Supervisors of Office and Administrative Support Workers",
+   "new": "Bookkeeping, Accounting, and Auditing Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902883193",
+   "title": "Unreal Engine Game Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902911610",
+   "title": "Rooftop Chef de Cuisine",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902913488",
+   "title": "Marketing Specialist",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902919500",
+   "title": "Mortgage Document Delivery & Shipping Coordinator",
+   "old": null,
+   "new": "Logisticians",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902923133",
+   "title": "Store Manager",
+   "old": "General and Operations Managers",
+   "new": "First-Line Supervisors of Retail Sales Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902925688",
+   "title": "Patient Service Coordinator III",
+   "old": null,
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902936885",
+   "title": "Student Transportation Services Administrator, EM-08",
+   "old": null,
+   "new": "Transportation, Storage, and Distribution Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902937010",
+   "title": "Retail Sales Associate",
+   "old": "Retail Salespersons",
+   "new": "Retail Salespersons",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902940590",
+   "title": "School Security Attendant I",
+   "old": "School Bus Monitors",
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3902940645",
+   "title": "Project Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902941845",
+   "title": "Senior Engineering Manager",
+   "old": "Sales Engineers",
+   "new": "Architectural and Engineering Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902942323",
+   "title": "CERTIFIED NURSING ASSISTANT (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902942413",
+   "title": "Senior Performance Engineer",
+   "old": "Solar Energy Systems Engineers",
+   "new": "Energy Engineers, Except Wind and Solar",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902944864",
+   "title": "Ecommerce Director",
+   "old": "Sales Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903422920",
+   "title": "Laboratory Operations (LabOps) Project Manager",
+   "old": "Managers, All Other",
+   "new": "Managers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903425741",
+   "title": "Senior Account Executive",
+   "old": "Advertising and Promotions Managers",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903426908",
+   "title": "Director of Architecture and Delivery",
+   "old": "Architecture Teachers, Postsecondary",
+   "new": "Computer and Information Systems Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903436212",
+   "title": "Clinical Project Manager",
+   "old": null,
+   "new": "Project Management Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3903441779",
+   "title": "Coupa Catalog and cXML Specialist",
+   "old": null,
+   "new": "Procurement Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903444937",
+   "title": "Linux Infrastructure Engineer",
+   "old": "Telecommunications Engineering Specialists",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903445326",
+   "title": "DevOps/Cloud Engineer",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903448181",
+   "title": "Nursing Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903456269",
+   "title": "Digital Marketing Executive",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903457371",
+   "title": "Cashier",
+   "old": "Cashiers",
+   "new": "Cashiers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903457372",
+   "title": "Cashier",
+   "old": "Cashiers",
+   "new": "Cashiers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903457515",
+   "title": "Residential Interior Designer / Project Manager",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903457665",
+   "title": "Site Reliability Engineer",
+   "old": "Computer and Information Research Scientists",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903459097",
+   "title": "Sr. Cyber Infrastructure Engineer",
+   "old": "Telecommunications Engineering Specialists",
+   "new": "Information Security Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903471110",
+   "title": "Junior Python, SQL, and AWS Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903472110",
+   "title": "Senior Linux System Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903472793",
+   "title": "Project Engineer \u2013 Renewable Natural Gas (RNG)",
+   "old": "Wind Energy Development Managers",
+   "new": "Energy Engineers, Except Wind and Solar",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903473000",
+   "title": "Mechanical Engineer",
+   "old": "Mechanical Engineers",
+   "new": "Mechanical Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903477389",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3903479151",
+   "title": "Interior Design Professional",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903481129",
+   "title": "Design Drafter",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903485766",
+   "title": "Sous Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903487009",
+   "title": "Print Designer",
+   "old": "Fashion Designers",
+   "new": "Fashion Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903489680",
+   "title": "Business Analyst",
+   "old": "Management Analysts",
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903801461",
+   "title": "Corporate Communications Manager",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903811873",
+   "title": "Medical Assistant I",
+   "old": "Medical Assistants",
+   "new": "Medical Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903813142",
+   "title": "Technical Supervisor",
+   "old": "First-Line Supervisors of Gambling Services Workers",
+   "new": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903815785",
+   "title": "Professional Employer Consultant",
+   "old": "Security Management Specialists",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903819358",
+   "title": "Full Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903819973",
+   "title": "Desktop Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903825418",
+   "title": "Desktop Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903825425",
+   "title": "Sr. IT Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903832206",
+   "title": "Full Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903843110",
+   "title": "Storage Engineer",
+   "old": null,
+   "new": "Computer Network Support Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3903845499",
+   "title": "Pricing Analyst",
+   "old": "Business Operations Specialists, All Other",
+   "new": "Financial and Investment Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903846089",
+   "title": "Marketing Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903848625",
+   "title": "Python Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903874905",
+   "title": "On-Site Support Technician",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903875246",
+   "title": "Room Attendant",
+   "old": "Food Servers, Nonrestaurant",
+   "new": "Locker Room, Coatroom, and Dressing Room Attendants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903875347",
+   "title": "Client Experience Specialist",
+   "old": "Labor Relations Specialists",
+   "new": "Customer Service Representatives",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903875381",
+   "title": "Public Safety Audit & Investigations Specialist",
+   "old": "Occupational Health and Safety Specialists",
+   "new": "Fraud Examiners, Investigators and Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903875424",
+   "title": "Certified Sterile Processing Technician",
+   "old": "Medical Equipment Preparers",
+   "new": "Medical Equipment Preparers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903875812",
+   "title": "Intermediate Cybersecurity Analyst",
+   "old": "Security Management Specialists",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903875897",
+   "title": "Systems Engineer",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3903876323",
+   "title": "Nurse Practitioner or Physician Assistant",
+   "old": "Nurse Practitioners",
+   "new": "Nurse Practitioners",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903876324",
+   "title": "Staffing Coord Supp Svcs",
+   "old": null,
+   "new": "Payroll and Timekeeping Clerks",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3903876763",
+   "title": "Product Manager (Underwriting and Delivery Modernization)",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903876839",
+   "title": "Instrumentation Specialist",
+   "old": "Nuclear Monitoring Technicians",
+   "new": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903876929",
+   "title": "Unknown",
+   "old": null,
+   "new": "Project Management Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3903877020",
+   "title": "Regional Training Manager, Franchise",
+   "old": null,
+   "new": "Training and Development Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903877141",
+   "title": "Unit Secretary",
+   "old": "Legal Secretaries and Administrative Assistants",
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903877572",
+   "title": "Psychiatric Technician",
+   "old": "Psychiatric Technicians",
+   "new": "Psychiatric Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903877614",
+   "title": "Allocator, Men's Outlet",
+   "old": null,
+   "new": "Logisticians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903877619",
+   "title": "A/R accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903878093",
+   "title": "Social Worker Per Visit",
+   "old": "Child, Family, and School Social Workers",
+   "new": "Healthcare Social Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903878572",
+   "title": "Maintenance Technician III",
+   "old": "Highway Maintenance Workers",
+   "new": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903878577",
+   "title": "Warehouse Lending Senior Operations and Construction Analyst",
+   "old": "Transportation, Storage, and Distribution Managers",
+   "new": "Credit Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903879087",
+   "title": "Patient Care Technician",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903881418",
+   "title": "Patient Care Technician PCT - Medical Oncology Unit - FT Nights",
+   "old": null,
+   "new": "Nursing Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3903883642",
+   "title": "IT Incident Manager",
+   "old": "Information Security Analysts",
+   "new": "Business Continuity Planners",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903893002",
+   "title": "Outside Employee Benefits Sales",
+   "old": "Compensation and Benefits Managers",
+   "new": "Insurance Sales Agents",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904055459",
+   "title": "Contract Specialist",
+   "old": "Logisticians",
+   "new": "Logisticians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904057898",
+   "title": "Business Development Representative",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904058984",
+   "title": "AV field service tech",
+   "old": "Audiovisual Equipment Installers and Repairers",
+   "new": "Audiovisual Equipment Installers and Repairers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904062309",
+   "title": "IT Specialist (INFOSEC)",
+   "old": "Mixing and Blending Machine Setters, Operators, and Tenders",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904071561",
+   "title": "React Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904073440",
+   "title": "Backend Developer (Python)",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904089065",
+   "title": "Network Deploy Technician",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer Network Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904098288",
+   "title": "Staff Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904099221",
+   "title": "Linux DevOps Engineer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904099689",
+   "title": "Administrative Associate",
+   "old": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "new": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904358928",
+   "title": "Planning Manager",
+   "old": "Supply Chain Managers",
+   "new": "Supply Chain Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904359922",
+   "title": "Business Development Manager",
+   "old": null,
+   "new": "Sales Engineers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904362543",
+   "title": "Account Specialist II",
+   "old": "Insurance Sales Agents",
+   "new": "Insurance Sales Agents",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904362763",
+   "title": "Executive Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904362880",
+   "title": "People Partner",
+   "old": "Probation Officers and Correctional Treatment Specialists",
+   "new": "Human Resources Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904364647",
+   "title": "Teacher Sp Ed - Res Interrelated - Special Education",
+   "old": null,
+   "new": "Special Education Teachers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904372129",
+   "title": "Civil Designer",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904384357",
+   "title": "Healthcare Assistant-MICU-Sharp Memorial Hospital-Night Shift-Full-Time",
+   "old": null,
+   "new": "Medical Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904384452",
+   "title": "Drafter/CAD Operator IV",
+   "old": "Mechanical Drafters",
+   "new": "Mechanical Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904385553",
+   "title": "Audio Engineer",
+   "old": "Broadcast Technicians",
+   "new": "Sound Engineering Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904387360",
+   "title": "Analyst",
+   "old": "Cost Estimators",
+   "new": "Insurance Sales Agents",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904388947",
+   "title": "Archeologist",
+   "old": "Anthropologists and Archeologists",
+   "new": "Anthropologists and Archeologists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904389201",
+   "title": "Director- Project Management",
+   "old": "Project Management Specialists",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904390389",
+   "title": "Social Worker",
+   "old": "Child, Family, and School Social Workers",
+   "new": "Social Workers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904391045",
+   "title": "Business Development Manager",
+   "old": "Wind Energy Development Managers",
+   "new": "Sales Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904391770",
+   "title": "Cook",
+   "old": "Chefs and Head Cooks",
+   "new": "Cooks, Institution and Cafeteria",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904393087",
+   "title": "Contracts Manager I",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904394631",
+   "title": "Operations Specialist for Paid Marketing/E-commerce and Bookkeeping",
+   "old": null,
+   "new": "Business Operations Specialists, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904395230",
+   "title": "History and English Teacher",
+   "old": "English Language and Literature Teachers, Postsecondary",
+   "new": "Secondary School Teachers, Except Special and Career/Technical Education",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904397818",
+   "title": "Network Engineer",
+   "old": null,
+   "new": "Penetration Testers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904410762",
+   "title": "Quality Supervisor",
+   "old": null,
+   "new": "Quality Control Systems Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904412929",
+   "title": "Unpaid Front-end Developer Intern",
+   "old": null,
+   "new": "Web Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904427809",
+   "title": "Automation Engineer",
+   "old": "Electrical Engineers",
+   "new": "Electrical Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904430618",
+   "title": "Marketing Specialist",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Sales and Related Workers, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904430633",
+   "title": "Member Services Representative II",
+   "old": "Tellers",
+   "new": "Customer Service Representatives",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904502300",
+   "title": "Oracle DBA",
+   "old": null,
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904511137",
+   "title": "Red Hat Linux Engineer",
+   "old": "Logistics Engineers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904517235",
+   "title": "Software Engineer",
+   "old": null,
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904563827",
+   "title": "Penetration Tester (Android & Cloud)",
+   "old": "Penetration Testers",
+   "new": "Penetration Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904566476",
+   "title": "Workforce Manager",
+   "old": "Human Resources Managers",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904569842",
+   "title": "Full Stack .Net Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904573343",
+   "title": "HVAC Assistant / HVAC Senior Assistant",
+   "old": null,
+   "new": "Helpers--Installation, Maintenance, and Repair Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904576339",
+   "title": "Salesforce Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904583316",
+   "title": "Procurement Manager \u2013 Distribution",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904587623",
+   "title": "Central Region Hospital President",
+   "old": null,
+   "new": "Chief Executives",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904589456",
+   "title": "WordPress Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904599762",
+   "title": "Assistant Property Manager",
+   "old": "Property, Real Estate, and Community Association Managers",
+   "new": "Property, Real Estate, and Community Association Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904703957",
+   "title": "Certified Nursing Assistant (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904704447",
+   "title": "Assistant Property Manager",
+   "old": "Property, Real Estate, and Community Association Managers",
+   "new": "Property, Real Estate, and Community Association Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904704994",
+   "title": "Sous Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904709160",
+   "title": "Application Security Analyst I",
+   "old": "Information Security Analysts",
+   "new": "Penetration Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904723053",
+   "title": "Lead Java Full Stack Developer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904728355",
+   "title": "CAD - GIS Coordinator",
+   "old": "Medical and Health Services Managers",
+   "new": "Facilities Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904729508",
+   "title": "Applied Scientist II, Amazon",
+   "old": null,
+   "new": "Computer and Information Research Scientists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904915617",
+   "title": "Women\u2019s Apparel Prints & Graphics Designer",
+   "old": "Graphic Designers",
+   "new": "Fashion Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904924378",
+   "title": "HR Operations Specialist or Analyst",
+   "old": "Industrial Engineering Technologists and Technicians",
+   "new": "Human Resources Assistants, Except Payroll and Timekeeping",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904927149",
+   "title": "Brand Content Manager (Social Media and Discord)",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904929128",
+   "title": "Site Reliability Engineer (SRE)",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904931534",
+   "title": "Web Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904933348",
+   "title": "SR HR Business Partner- MON EMS",
+   "old": null,
+   "new": "Human Resources Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904936358",
+   "title": "Security Engineer",
+   "old": "Security Management Specialists",
+   "new": "Information Security Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904937937",
+   "title": "Tutoring Launch Specialist",
+   "old": null,
+   "new": "Tutors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904939644",
+   "title": "Senior Director, Construction",
+   "old": "Construction Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904939834",
+   "title": "Environmental Compliance Engineer",
+   "old": null,
+   "new": "Environmental Engineers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904942277",
+   "title": "Assistant Property Manager",
+   "old": "Property, Real Estate, and Community Association Managers",
+   "new": "Property, Real Estate, and Community Association Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904942878",
+   "title": "Electrical PCB Engineer - Intermediate",
+   "old": "Middle School Teachers, Except Special and Career/Technical Education",
+   "new": "Electrical Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904946250",
+   "title": "SOCSOUTH Program Support Manager",
+   "old": "Office Clerks, General",
+   "new": "Supply Chain Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904949777",
+   "title": "DevOps/Automation Engineer",
+   "old": "Electrical Engineers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904950019",
+   "title": "Sr. Agile Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904950417",
+   "title": "Engineer, Release Engineering",
+   "old": "Automotive Engineers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904950521",
+   "title": "Engineer, Release Engineering",
+   "old": "Automotive Engineers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904952274",
+   "title": "Project Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904952708",
+   "title": "PSAB: Power Generation Lead - Saudi Arabia",
+   "old": "Electrical Engineers",
+   "new": "Power Plant Operators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904953470",
+   "title": "Sourcing Manager",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904953676",
+   "title": "Sr Azure Devops Engineer with Frontend",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904962481",
+   "title": "Business Consultant",
+   "old": "Management Analysts",
+   "new": "Management Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904964513",
+   "title": "Production Planner",
+   "old": "Logisticians",
+   "new": "Production, Planning, and Expediting Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904982937",
+   "title": "Python Engineer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904985330",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904988280",
+   "title": "Healthcare Assistant-Guest Services-Sharp Memorial Hospital-Variable shift-Per Diem",
+   "old": null,
+   "new": "Medical Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904989122",
+   "title": "Group 39: IT Support CO-OP",
+   "old": null,
+   "new": "Computer User Support Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904991266",
+   "title": "Student Success Advisor, College of Liberal and Professional Studies",
+   "old": null,
+   "new": "Educational, Guidance, and Career Counselors and Advisors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904992461",
+   "title": "Commercial Credit Analyst",
+   "old": "Credit Analysts",
+   "new": "Credit Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904993572",
+   "title": "Senior Facilities Maintenance Technician",
+   "old": "Maintenance and Repair Workers, General",
+   "new": "Maintenance and Repair Workers, General",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904995837",
+   "title": "Information Systems Security Officer",
+   "old": "Information Security Analysts",
+   "new": "Information Security Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905202574",
+   "title": "Director of Strategic Accounts",
+   "old": "Purchasing Managers",
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3905205930",
+   "title": "Supplier Quality Engineer",
+   "old": "Validation Engineers",
+   "new": "Validation Engineers",
+   "how": "tfidf"
+  },
+  {
+   "job": "job_3905206605",
+   "title": "Service Coordinator",
+   "old": "Medical Secretaries and Administrative Assistants",
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905210225",
+   "title": "Certified Nurse Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905223252",
+   "title": "Chief Estimator",
+   "old": "Insurance Appraisers, Auto Damage",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905233922",
+   "title": "Interior Design Assistant",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905235832",
+   "title": "Sr. Project Manager (On-sitework)",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905235860",
+   "title": "Packer/Shipper",
+   "old": null,
+   "new": "Shipping, Receiving, and Inventory Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905237946",
+   "title": "IT Engineer",
+   "old": "Logistics Engineers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905238306",
+   "title": "Scaled Agile Framework (SAFe) Product Owner",
+   "old": null,
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905243901",
+   "title": "Manager, Manufacturing Engineering",
+   "old": "Manufacturing Engineers",
+   "new": "Industrial Production Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905247510",
+   "title": "Case Manager",
+   "old": "Social and Community Service Managers",
+   "new": "Social and Human Service Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905249090",
+   "title": "Junior Digital Marketing Specialist",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Search Marketing Strategists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905251914",
+   "title": "Solution Architect",
+   "old": "Computer Systems Analysts",
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905275524",
+   "title": "Associate Planner",
+   "old": "Logisticians",
+   "new": "Production, Planning, and Expediting Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905286152",
+   "title": "Full Stack Developer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905286427",
+   "title": "Sexual Misconduct Prevention and Response Associate",
+   "old": null,
+   "new": "Healthcare Social Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905287272",
+   "title": "Principal IT Architect",
+   "old": null,
+   "new": "Computer Systems Engineers/Architects",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905290367",
+   "title": "Multimedia Specialist",
+   "old": "Librarians and Media Collections Specialists",
+   "new": "Special Effects Artists and Animators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905291042",
+   "title": "Team Lead, Agency Asset Management",
+   "old": null,
+   "new": "Financial Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905292405",
+   "title": "Java Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905293465",
+   "title": "Sr. Buyer III",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905293844",
+   "title": "Co-Manager",
+   "old": null,
+   "new": "First-Line Supervisors of Retail Sales Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905300886",
+   "title": "Supplier Quality Engineer III",
+   "old": null,
+   "new": "Quality Control Systems Managers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905304114",
+   "title": "Desktop Support Technician",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905304128",
+   "title": "Line Cook",
+   "old": "Cooks, Fast Food",
+   "new": "Cooks, Restaurant",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905306030",
+   "title": "Logistics Specialist I",
+   "old": null,
+   "new": "Logisticians",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905323092",
+   "title": "Sr Distinguished Engineer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905327885",
+   "title": "NetBackup admin",
+   "old": null,
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905330537",
+   "title": "7/8 Math Teacher",
+   "old": "Mathematical Science Teachers, Postsecondary",
+   "new": "Secondary School Teachers, Except Special and Career/Technical Education",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905330636",
+   "title": "Field Services Technician",
+   "old": "Electro-Mechanical and Mechatronics Technologists and Technicians",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905331350",
+   "title": "Deskside Technician",
+   "old": "Engineering Technologists and Technicians, Except Drafters, All Other",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905332844",
+   "title": "Lead Industrial Designer",
+   "old": "Commercial and Industrial Designers",
+   "new": "Commercial and Industrial Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905334487",
+   "title": "Certified Nursing Assistant - LTC",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905335078",
+   "title": "Senior Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905335178",
+   "title": "Intern",
+   "old": null,
+   "new": "Project Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905336303",
+   "title": "Leon County Shelter Case Manager",
+   "old": null,
+   "new": "Social and Human Service Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905336400",
+   "title": "Salesforce Application Developer",
+   "old": "Web Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905336479",
+   "title": "Clinical Territory Manager (CTM)",
+   "old": "Sales Managers",
+   "new": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905336683",
+   "title": "Quality Manager",
+   "old": "Industrial Production Managers",
+   "new": "Quality Control Systems Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905336721",
+   "title": "Unknown",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905337406",
+   "title": "Maintenance Technician I",
+   "old": "Highway Maintenance Workers",
+   "new": "Maintenance and Repair Workers, General",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905338634",
+   "title": "Mission Information Systems Engineer",
+   "old": "Database Architects",
+   "new": "Computer Network Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905339606",
+   "title": "Engineer, Vulnerability Management and Configuration",
+   "old": null,
+   "new": "Penetration Testers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905340038",
+   "title": "Senior Account Executive",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905341028",
+   "title": "Senior Database Administrator",
+   "old": "Database Administrators",
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905349685",
+   "title": "Senior Underwriter",
+   "old": "Insurance Underwriters",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905351408",
+   "title": "Enterprise Sales Consultant",
+   "old": null,
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905354160",
+   "title": "Supply Chain Coordinator",
+   "old": "Logisticians",
+   "new": "Logisticians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905355022",
+   "title": "Onsite Desktop Support Technician \u2013 Avondale, LA",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905366544",
+   "title": "Business Intelligence Engineer III",
+   "old": "Human Resources Specialists",
+   "new": "Business Intelligence Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905369136",
+   "title": "Senior Governance, Risk and Compliance (GRC)",
+   "old": "Compliance Managers",
+   "new": "Compliance Officers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905371838",
+   "title": "Network Operations Support Staff",
+   "old": "Network and Computer Systems Administrators",
+   "new": "Security Management Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905371846",
+   "title": "Construction Manager (CM)",
+   "old": "Construction Managers",
+   "new": "Construction Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905375137",
+   "title": "Program Manager (PM)",
+   "old": "General and Operations Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905379052",
+   "title": "Mobile OSC Specialist",
+   "old": "Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",
+   "new": "Logistics Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905394275",
+   "title": "Senior Bridge Design Engineer",
+   "old": "Civil Engineers",
+   "new": "Civil Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905396275",
+   "title": "Director, Data Science & Advanced Analytics, Ecosystem Risk Programs",
+   "old": null,
+   "new": "Data Scientists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905648682",
+   "title": "Assistant Manager",
+   "old": "Physical Therapist Assistants",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905661430",
+   "title": "Paralegal - Community Revitalization Project",
+   "old": null,
+   "new": "Paralegals and Legal Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905670181",
+   "title": "Assistant Store Manager",
+   "old": "General and Operations Managers",
+   "new": "First-Line Supervisors of Retail Sales Workers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905685725",
+   "title": "Software Engineer, Android",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905693735",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3905697578",
+   "title": "Center Operations Specialist",
+   "old": "Industrial Engineering Technologists and Technicians",
+   "new": "Social and Human Service Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905823968",
+   "title": "Master Data Analyst",
+   "old": "Financial Quantitative Analysts",
+   "new": "Data Warehousing Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905831505",
+   "title": "Java Full Stack Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905839938",
+   "title": "Retail Associate",
+   "old": null,
+   "new": "Retail Salespersons",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905848457",
+   "title": "Helpdesk Technician",
+   "old": "Computer Network Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905849439",
+   "title": "Quality Control Chemist",
+   "old": "Chemists",
+   "new": "Quality Control Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905849524",
+   "title": "Desktop Support Analyst",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905849884",
+   "title": "Patient Care Technician",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905852062",
+   "title": "Sr IT Project Manager",
+   "old": "Architectural and Engineering Managers",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905852655",
+   "title": "Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905858219",
+   "title": "Cyber Software Engineering, SME",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905858234",
+   "title": "Audiovisual Systems Account Manager",
+   "old": "Electronics Engineers, Except Computer",
+   "new": "Sales Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905859489",
+   "title": "Senior Management Consultant, EITS Security Incident Response (IR) Tier III",
+   "old": "Information Security Analysts",
+   "new": "Digital Forensics Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905860116",
+   "title": "Cyber Security Technical Lead Subject Matter Expert",
+   "old": null,
+   "new": "Information Security Engineers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905860132",
+   "title": "Agronomy Intern",
+   "old": "Farmers, Ranchers, and Other Agricultural Managers",
+   "new": "Agricultural Technicians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905872354",
+   "title": "Unix/Linux Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905884161",
+   "title": "Linux Administrator",
+   "old": "Administrative Services Managers",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905885140",
+   "title": "Help Desk Analyst",
+   "old": "Computer User Support Specialists",
+   "new": "Computer User Support Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905886070",
+   "title": "Senior UI Developer",
+   "old": "Database Architects",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905886139",
+   "title": "Senior Systems Administrator",
+   "old": "Computer and Information Systems Managers",
+   "new": "Network and Computer Systems Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905889289",
+   "title": "Human Resources Manager",
+   "old": "Human Resources Managers",
+   "new": "Human Resources Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906071697",
+   "title": "JavaScript Developer",
+   "old": "Web Developers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906091983",
+   "title": "Entry level desktop support - MAC",
+   "old": null,
+   "new": "Computer User Support Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3906092756",
+   "title": "Registered Architect for Design Project Manager",
+   "old": "Architects, Except Landscape and Naval",
+   "new": "Architectural and Engineering Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906092853",
+   "title": "RN",
+   "old": null,
+   "new": "Registered Nurses",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906094481",
+   "title": "Business Development Representative (BDR)",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906094760",
+   "title": "Principal ERP Program Executive",
+   "old": "Chief Executives",
+   "new": "Computer Systems Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906094904",
+   "title": "Supplier Quality Engineer",
+   "old": "Validation Engineers",
+   "new": "Quality Control Analysts",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906095501",
+   "title": "Python Perl Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906098126",
+   "title": "Mainframe Database Administrator DB2",
+   "old": "Network and Computer Systems Administrators",
+   "new": "Database Administrators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906220910",
+   "title": "Android engineer",
+   "old": "Logistics Engineers",
+   "new": "Web Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906223395",
+   "title": "Lead AEM Developer",
+   "old": "Database Architects",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906223537",
+   "title": "ECC Designer/Programmer (CMP- ME - Augusta - General Office)",
+   "old": "Computer Programmers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906224793",
+   "title": "Lead Enterprise Risk Officer",
+   "old": "Financial Risk Specialists",
+   "new": "Financial Risk Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906224875",
+   "title": "Teacher Language Arts - Grade 6",
+   "old": null,
+   "new": "Middle School Teachers, Except Special and Career/Technical Education",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3906225629",
+   "title": "Lead Pricing Analyst",
+   "old": "Cost Estimators",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906225898",
+   "title": "Software Engineer",
+   "old": null,
+   "new": "Software Developers",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3906225988",
+   "title": "Certified Medical Assistant/BA",
+   "old": "Medical Assistants",
+   "new": "Medical Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906227274",
+   "title": "Full-Stack Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906228489",
+   "title": "Plant Manager",
+   "old": "Industrial Production Managers",
+   "new": "Industrial Production Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906231572",
+   "title": "Senior Principal Software Engineer",
+   "old": "Software Developers",
+   "new": "Software Developers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906236202",
+   "title": "Senior Media Manager",
+   "old": "Media Programming Directors",
+   "new": "Media Programming Directors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906237232",
+   "title": "Technical Director",
+   "old": "Computer and Information Systems Managers",
+   "new": "Media Technical Directors/Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906248221",
+   "title": "Purchasing Agent",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906249706",
+   "title": "Sous Chef",
+   "old": "Chefs and Head Cooks",
+   "new": "Chefs and Head Cooks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906252522",
+   "title": "Senior Agile Transformation Coach",
+   "old": "Computer and Information Systems Managers",
+   "new": "Business Operations Specialists, All Other",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906254083",
+   "title": "Learning Resource Center Specialist",
+   "old": "Training and Development Managers",
+   "new": "Tutors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906254633",
+   "title": "Breakfast Cook",
+   "old": "Cooks, Restaurant",
+   "new": "Cooks, Short Order",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906257295",
+   "title": "Project Manager - Enterprise Solutions",
+   "old": "Financial Risk Specialists",
+   "new": "Information Technology Project Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906259324",
+   "title": "Account Manager",
+   "old": "Advertising and Promotions Managers",
+   "new": "Loan Officers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906259593",
+   "title": "Data Engineering Lead",
+   "old": "Architectural and Engineering Managers",
+   "new": "Database Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906259837",
+   "title": "Senior Quality Assurance Lead",
+   "old": "Validation Engineers",
+   "new": "Quality Control Systems Managers",
+   "how": "llm"
+  }
+ ],
+ "summary": {
+  "roles": {
+   "total": 135,
+   "changed": 79
+  },
+  "jobs": {
+   "total": 707,
+   "changed": 427
+  }
+ }
+}

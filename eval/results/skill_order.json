@@ -1,0 +1,542 @@
+{
+ "version": "stat-1.0",
+ "rules": {
+  "grid_C": [
+   0.03,
+   0.1,
+   0.3,
+   1.0,
+   3.0,
+   10.0
+  ],
+  "stable_share": 0.8,
+  "bootstrap": 100,
+  "delta": 0.2,
+  "min_both": 20,
+  "nesting": [
+   0.8,
+   0.6
+  ],
+  "seed": 573
+ },
+ "networks": {
+  "resume": {
+   "skills": 51,
+   "documents": 1380,
+   "C": 1.0,
+   "heldout_logloss": {
+    "0.03": 0.19608,
+    "0.1": 0.16881,
+    "0.3": 0.15667,
+    "1.0": 0.15552,
+    "3.0": 0.16318,
+    "10.0": 0.17592
+   },
+   "edges_point_fit": 519,
+   "stable_pos": 142,
+   "stable_neg": 63,
+   "top_edges": [
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:cascading-style-sheets-css",
+     "b": "onet:tool:hypertext-markup-language-html",
+     "a_label": "CSS",
+     "b_label": "HTML",
+     "weight": 4.0516,
+     "stability": 1.0,
+     "co_mentions": 52
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:adobe-illustrator",
+     "b": "onet:tool:adobe-photoshop",
+     "a_label": "Adobe Illustrator",
+     "b_label": "Adobe Photoshop",
+     "weight": 3.3469,
+     "stability": 1.0,
+     "co_mentions": 58
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:autodesk-autocad",
+     "b": "onet:tool:dassault-systemes-solidworks",
+     "a_label": "AutoCAD",
+     "b_label": "SolidWorks",
+     "weight": 3.3405,
+     "stability": 1.0,
+     "co_mentions": 23
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:hypertext-markup-language-html",
+     "b": "onet:tool:javascript",
+     "a_label": "HTML",
+     "b_label": "JavaScript",
+     "weight": 3.3161,
+     "stability": 1.0,
+     "co_mentions": 46
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:microsoft-asp-net",
+     "b": "onet:tool:microsoft-visual-c-net",
+     "a_label": "Microsoft ASP.NET",
+     "b_label": "C#",
+     "weight": 3.2214,
+     "stability": 0.98,
+     "co_mentions": 14
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:adobe-indesign",
+     "b": "onet:tool:adobe-photoshop",
+     "a_label": "Adobe InDesign",
+     "b_label": "Adobe Photoshop",
+     "weight": 3.0747,
+     "stability": 1.0,
+     "co_mentions": 50
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:microsoft-active-directory",
+     "b": "onet:tool:microsoft-windows-server",
+     "a_label": "Microsoft Active Directory",
+     "b_label": "Microsoft Windows Server",
+     "weight": 2.9171,
+     "stability": 1.0,
+     "co_mentions": 21
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:microsoft-excel",
+     "b": "onet:tool:microsoft-word",
+     "a_label": "Microsoft Excel",
+     "b_label": "Microsoft Word",
+     "weight": 2.9123,
+     "stability": 1.0,
+     "co_mentions": 552
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:adobe-creative-cloud-software",
+     "b": "onet:tool:cascading-style-sheets-css",
+     "a_label": "Adobe Creative Suite",
+     "b_label": "CSS",
+     "weight": 2.5633,
+     "stability": 1.0,
+     "co_mentions": 14
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:linux",
+     "b": "onet:tool:unix",
+     "a_label": "Linux",
+     "b_label": "UNIX",
+     "weight": 2.5431,
+     "stability": 1.0,
+     "co_mentions": 27
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:linux",
+     "b": "onet:tool:mysql",
+     "a_label": "Linux",
+     "b_label": "MySQL",
+     "weight": 2.5203,
+     "stability": 1.0,
+     "co_mentions": 18
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:dassault-systemes-solidworks",
+     "b": "onet:tool:the-mathworks-matlab",
+     "a_label": "SolidWorks",
+     "b_label": "MATLAB",
+     "weight": 2.437,
+     "stability": 1.0,
+     "co_mentions": 14
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:google-analytics",
+     "b": "onet:tool:wordpress",
+     "a_label": "Google Analytics",
+     "b_label": "WordPress",
+     "weight": 2.3992,
+     "stability": 1.0,
+     "co_mentions": 11
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:microsoft-powerpoint",
+     "b": "onet:tool:microsoft-word",
+     "a_label": "Microsoft PowerPoint",
+     "b_label": "Microsoft Word",
+     "weight": 2.3978,
+     "stability": 1.0,
+     "co_mentions": 454
+    },
+    {
+     "type": "POS_RESUME_DEP",
+     "a": "onet:tool:microsoft-active-directory",
+     "b": "onet:tool:vmware",
+     "a_label": "Microsoft Active Directory",
+     "b_label": "VMware",
+     "weight": 2.3918,
+     "stability": 0.99,
+     "co_mentions": 22
+    }
+   ]
+  },
+  "job": {
+   "skills": 83,
+   "documents": 6598,
+   "C": 1.0,
+   "heldout_logloss": {
+    "0.03": 0.09219,
+    "0.1": 0.08138,
+    "0.3": 0.07806,
+    "1.0": 0.07797,
+    "3.0": 0.07967,
+    "10.0": 0.08178
+   },
+   "edges_point_fit": 1141,
+   "stable_pos": 262,
+   "stable_neg": 347,
+   "top_edges": [
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:pytorch",
+     "b": "onet:tool:tensorflow",
+     "a_label": "PyTorch",
+     "b_label": "TensorFlow",
+     "weight": 5.8603,
+     "stability": 1.0,
+     "co_mentions": 26
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:cascading-style-sheets-css",
+     "b": "onet:tool:hypertext-markup-language-html",
+     "a_label": "CSS",
+     "b_label": "HTML",
+     "weight": 5.6854,
+     "stability": 1.0,
+     "co_mentions": 133
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:adobe-illustrator",
+     "b": "onet:tool:adobe-photoshop",
+     "a_label": "Adobe Illustrator",
+     "b_label": "Adobe Photoshop",
+     "weight": 4.7929,
+     "stability": 1.0,
+     "co_mentions": 36
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:adobe-indesign",
+     "b": "onet:tool:adobe-photoshop",
+     "a_label": "Adobe InDesign",
+     "b_label": "Adobe Photoshop",
+     "weight": 4.7465,
+     "stability": 1.0,
+     "co_mentions": 48
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:google-ads",
+     "b": "onet:tool:google-analytics",
+     "a_label": "Google Ads",
+     "b_label": "Google Analytics",
+     "weight": 4.5127,
+     "stability": 1.0,
+     "co_mentions": 12
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:microsoft-asp-net",
+     "b": "onet:tool:microsoft-visual-c-net",
+     "a_label": "Microsoft ASP.NET",
+     "b_label": "C#",
+     "weight": 4.0693,
+     "stability": 1.0,
+     "co_mentions": 19
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:autodesk-autocad",
+     "b": "onet:tool:autodesk-revit",
+     "a_label": "AutoCAD",
+     "b_label": "Revit",
+     "weight": 3.8517,
+     "stability": 1.0,
+     "co_mentions": 45
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:microsoft-active-directory",
+     "b": "onet:tool:microsoft-windows-server",
+     "a_label": "Microsoft Active Directory",
+     "b_label": "Microsoft Windows Server",
+     "weight": 3.771,
+     "stability": 1.0,
+     "co_mentions": 24
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:apache-hadoop",
+     "b": "onet:tool:apache-spark",
+     "a_label": "Apache Hadoop",
+     "b_label": "Apache Spark",
+     "weight": 3.5243,
+     "stability": 1.0,
+     "co_mentions": 28
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:skype",
+     "b": "onet:tool:zoom",
+     "a_label": "Skype",
+     "b_label": "Zoom",
+     "weight": 3.5094,
+     "stability": 0.96,
+     "co_mentions": 5
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:linux",
+     "b": "onet:tool:unix",
+     "a_label": "Linux",
+     "b_label": "UNIX",
+     "weight": 3.3887,
+     "stability": 1.0,
+     "co_mentions": 67
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:docker",
+     "b": "onet:tool:kubernetes",
+     "a_label": "Docker",
+     "b_label": "Kubernetes",
+     "weight": 3.3879,
+     "stability": 1.0,
+     "co_mentions": 106
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:adobe-after-effects",
+     "b": "onet:tool:adobe-photoshop",
+     "a_label": "Adobe After Effects",
+     "b_label": "Adobe Photoshop",
+     "weight": 3.368,
+     "stability": 1.0,
+     "co_mentions": 14
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:microsoft-power-bi",
+     "b": "onet:tool:tableau",
+     "a_label": "Microsoft Power BI",
+     "b_label": "Tableau",
+     "weight": 3.3208,
+     "stability": 1.0,
+     "co_mentions": 86
+    },
+    {
+     "type": "POS_JOB_DEP",
+     "a": "onet:tool:google-analytics",
+     "b": "onet:tool:wordpress",
+     "a_label": "Google Analytics",
+     "b_label": "WordPress",
+     "weight": 3.2665,
+     "stability": 1.0,
+     "co_mentions": 11
+    }
+   ]
+  }
+ },
+ "order_gates_surviving": {
+  "stable_positive": 142,
+  "threshold_gap": 100,
+  "support": 57,
+  "nesting": 11
+ },
+ "order": {
+  "edges": [
+   {
+    "lower": "onet:tool:adobe-photoshop",
+    "higher": "onet:tool:adobe-dreamweaver",
+    "lower_label": "Adobe Photoshop",
+    "higher_label": "Adobe Dreamweaver",
+    "b_lower": -1.091,
+    "b_higher": 0.728,
+    "gap_q05": 1.591,
+    "co_mentions": 29,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:adobe-photoshop",
+    "higher": "onet:tool:adobe-illustrator",
+    "lower_label": "Adobe Photoshop",
+    "higher_label": "Adobe Illustrator",
+    "b_lower": -1.091,
+    "b_higher": 0.072,
+    "gap_q05": 0.948,
+    "co_mentions": 58,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:adobe-photoshop",
+    "higher": "onet:tool:adobe-indesign",
+    "lower_label": "Adobe Photoshop",
+    "higher_label": "Adobe InDesign",
+    "b_lower": -1.091,
+    "b_higher": 0.273,
+    "gap_q05": 1.193,
+    "co_mentions": 50,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:hypertext-markup-language-html",
+    "higher": "onet:tool:cascading-style-sheets-css",
+    "lower_label": "HTML",
+    "higher_label": "CSS",
+    "b_lower": -0.642,
+    "b_higher": 0.234,
+    "gap_q05": 0.695,
+    "co_mentions": 52,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:hypertext-markup-language-html",
+    "higher": "onet:tool:javascript",
+    "lower_label": "HTML",
+    "higher_label": "JavaScript",
+    "b_lower": -0.642,
+    "b_higher": 0.313,
+    "gap_q05": 0.733,
+    "co_mentions": 46,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:hypertext-markup-language-html",
+    "higher": "onet:tool:php",
+    "lower_label": "HTML",
+    "higher_label": "PHP",
+    "b_lower": -0.642,
+    "b_higher": 0.758,
+    "gap_q05": 1.171,
+    "co_mentions": 29,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:microsoft-excel",
+    "higher": "onet:tool:microsoft-access",
+    "lower_label": "Microsoft Excel",
+    "higher_label": "Microsoft Access",
+    "b_lower": -3.528,
+    "b_higher": -1.216,
+    "gap_q05": 2.175,
+    "co_mentions": 175,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:microsoft-excel",
+    "higher": "onet:tool:microsoft-outlook",
+    "lower_label": "Microsoft Excel",
+    "higher_label": "Microsoft Outlook",
+    "b_lower": -3.528,
+    "b_higher": -1.918,
+    "gap_q05": 1.495,
+    "co_mentions": 287,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:microsoft-excel",
+    "higher": "onet:tool:oracle-hyperion",
+    "lower_label": "Microsoft Excel",
+    "higher_label": "Oracle Hyperion",
+    "b_lower": -3.528,
+    "b_higher": 0.853,
+    "gap_q05": 4.101,
+    "co_mentions": 25,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:microsoft-word",
+    "higher": "onet:tool:microsoft-outlook",
+    "lower_label": "Microsoft Word",
+    "higher_label": "Microsoft Outlook",
+    "b_lower": -2.961,
+    "b_higher": -1.918,
+    "gap_q05": 0.937,
+    "co_mentions": 266,
+    "in_hasse": true
+   },
+   {
+    "lower": "onet:tool:structured-query-language-sql",
+    "higher": "onet:tool:oracle-database",
+    "lower_label": "SQL",
+    "higher_label": "Oracle Database",
+    "b_lower": -0.736,
+    "b_higher": 0.539,
+    "gap_q05": 1.068,
+    "co_mentions": 34,
+    "in_hasse": true
+   }
+  ],
+  "hasse_edges": 11,
+  "closure_pairs": 11,
+  "comparable_skills": 15,
+  "unplaced_or_isolated": [
+   "ADP",
+   "Adobe Acrobat",
+   "Adobe Creative Suite",
+   "Atlassian JIRA",
+   "AutoCAD",
+   "C#",
+   "C++",
+   "Google Analytics",
+   "IBM SPSS",
+   "Intuit QuickBooks",
+   "Java",
+   "Kronos",
+   "Linux",
+   "Lotus Notes",
+   "MATLAB",
+   "Microsoft ASP.NET",
+   "Microsoft Active Directory",
+   "Microsoft Office",
+   "Microsoft PowerPoint",
+   "Microsoft Project",
+   "Microsoft SQL Server",
+   "Microsoft SharePoint",
+   "Microsoft Visio",
+   "Microsoft Visual Basic",
+   "Microsoft Windows Server",
+   "MySQL",
+   "Oracle PeopleSoft",
+   "Python",
+   "SAP",
+   "SAP Crystal Reports",
+   "SAS",
+   "Salesforce",
+   "SolidWorks",
+   "UNIX",
+   "VMware",
+   "WordPress"
+  ],
+  "is_dag": true,
+  "relation": "CORPUS_PRECEDES (stable related endorsement pattern, not a prerequisite)"
+ },
+ "neo4j": {
+  "STAT_OF": 93,
+  "CORPUS_PRECEDES": 11,
+  "NEG_JOB_DEP": 347,
+  "NEG_RESUME_DEP": 63,
+  "POS_JOB_DEP": 262,
+  "POS_RESUME_DEP": 142
+ }
+}

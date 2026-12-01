@@ -1,0 +1,703 @@
+{
+ "roles": [
+  {
+   "cv": "cvk_20736486",
+   "role": "Healthcare Unit Coordinator",
+   "old": "Medical Records Specialists",
+   "new": "Medical Records Specialists",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Certified Nursing Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Cardiac Cath Lab Administrative Assistant II",
+   "old": "Medical Secretaries and Administrative Assistants",
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_20736486",
+   "role": "Certified Nursing Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28663949",
+   "role": "Owner/ Freelance Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28663949",
+   "role": "Senior Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_28663949",
+   "role": "Owner / Freelance Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Principal Subcontracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Associate Buyer",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Subcontracts Administrator/Buyer",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Subcontracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Buyer",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Subcontracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_85918100",
+   "role": "Sales Agent",
+   "old": "Real Estate Sales Agents",
+   "new": "Real Estate Sales Agents",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_91197243",
+   "role": "SENIOR VICE PRESIDENT",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_91197243",
+   "role": "Account Executive",
+   "old": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "cv": "cvk_91197243",
+   "role": "PUBLIC RELATIONS MANAGER",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  }
+ ],
+ "jobs": [
+  {
+   "job": "job_3884442707",
+   "title": "Architectural Designer",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885109915",
+   "title": "Sales Representative",
+   "old": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "new": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+   "how": "llm"
+  },
+  {
+   "job": "job_3885828263",
+   "title": "Special Loans - Administrative Assistant",
+   "old": null,
+   "new": "Mail Clerks and Mail Machine Operators, Except Postal Service",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3887475425",
+   "title": "Senior Sales Executive",
+   "old": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "new": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887495294",
+   "title": "Junior Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887886236",
+   "title": "Patient Care Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3887916037",
+   "title": "Community Relations Manager",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888030129",
+   "title": "Director of Investment Management & Corporate Public Relations",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3888065992",
+   "title": "Social Media Marketing Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889499579",
+   "title": "Mid-Level Interior Architect",
+   "old": "Architects, Except Landscape and Naval",
+   "new": "Architects, Except Landscape and Naval",
+   "how": "llm"
+  },
+  {
+   "job": "job_3889772430",
+   "title": "Marketing And Public Relations Specialist",
+   "old": null,
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3889777036",
+   "title": "Senior Account Executive",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891076399",
+   "title": "CAD Drafter",
+   "old": "Mechanical Drafters",
+   "new": "Mechanical Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3891270862",
+   "title": "Public Relations Associate",
+   "old": null,
+   "new": "Public Relations Specialists",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3891279294",
+   "title": "Certified Nursing Assistant (C N A)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894215078",
+   "title": "Senior Estimator",
+   "old": "Cost Estimators",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3894980127",
+   "title": "Senior Account Executive",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898166778",
+   "title": "Drafter II, III / Designer I, II",
+   "old": "Mechanical Drafters",
+   "new": "Mechanical Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898168088",
+   "title": "Sr. Marketing Manager for the Americas",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3898175011",
+   "title": "Architect",
+   "old": "Architects, Except Landscape and Naval",
+   "new": "Architects, Except Landscape and Naval",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899521963",
+   "title": "Administrator Position",
+   "old": "Executive Secretaries and Executive Administrative Assistants",
+   "new": "Executive Secretaries and Executive Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3899528550",
+   "title": "Loan Operations Specialist",
+   "old": "Loan Interviewers and Clerks",
+   "new": "Loan Interviewers and Clerks",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900074174",
+   "title": "Associate Director of Contracts and Procurement Strategy",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900082970",
+   "title": "Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900951879",
+   "title": "Senior Project Manager- Development Services",
+   "old": "Landscape Architects",
+   "new": "Landscape Architects",
+   "how": "llm"
+  },
+  {
+   "job": "job_3900964412",
+   "title": "Subcontract Administrator \u2013 Proposal Specialist, Sr.",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901176399",
+   "title": "Project Accountant",
+   "old": "Accountants and Auditors",
+   "new": "Accountants and Auditors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901181072",
+   "title": "Clinical Support",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901345940",
+   "title": "3D Rendering Artist",
+   "old": "Graphic Designers",
+   "new": "Graphic Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901476321",
+   "title": "Sr. Director/VP, Climate Tech PR",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901697750",
+   "title": "Medical Assistant",
+   "old": "Medical Assistants",
+   "new": "Medical Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901940214",
+   "title": "entry-level designer",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901946159",
+   "title": "Digital Designer",
+   "old": "Web and Digital Interface Designers",
+   "new": "Web and Digital Interface Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901964493",
+   "title": "Buyer",
+   "old": null,
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3901989980",
+   "title": "Public Relations Intern",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3901994781",
+   "title": "Advisor, Corporate Reputation (Local Hybrid/ Non-Local Remote)",
+   "old": null,
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902310200",
+   "title": "Senior Interior Designer",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902347356",
+   "title": "Senior SubContracts Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902347679",
+   "title": "Interior Designer Selections Coordinator",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902352292",
+   "title": "Global Social Media Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902757396",
+   "title": "Subcontract Administrator",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902782961",
+   "title": "Certified Nursing Assistant (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902845603",
+   "title": "Real Estate Salesperson",
+   "old": "Real Estate Sales Agents",
+   "new": "Real Estate Sales Agents",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902848170",
+   "title": "Certified Nursing Assistant (CNA)",
+   "old": null,
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902864828",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3902868126",
+   "title": "Director of Global Communications",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902913488",
+   "title": "Marketing Specialist",
+   "old": "Market Research Analysts and Marketing Specialists",
+   "new": "Market Research Analysts and Marketing Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3902925688",
+   "title": "Patient Service Coordinator III",
+   "old": null,
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3902942323",
+   "title": "CERTIFIED NURSING ASSISTANT (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903448181",
+   "title": "Nursing Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903457515",
+   "title": "Residential Interior Designer / Project Manager",
+   "old": null,
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903477389",
+   "title": "Unknown",
+   "old": null,
+   "new": null,
+   "how": "llm-none"
+  },
+  {
+   "job": "job_3903479151",
+   "title": "Interior Design Professional",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903481129",
+   "title": "Design Drafter",
+   "old": "Architectural and Civil Drafters",
+   "new": "Architectural and Civil Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903487009",
+   "title": "Print Designer",
+   "old": "Fashion Designers",
+   "new": "Fashion Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903801461",
+   "title": "Corporate Communications Manager",
+   "old": "Public Relations Managers",
+   "new": "Public Relations Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903811873",
+   "title": "Medical Assistant I",
+   "old": "Medical Assistants",
+   "new": "Medical Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903846089",
+   "title": "Marketing Manager",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903879087",
+   "title": "Patient Care Technician",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3903881418",
+   "title": "Patient Care Technician PCT - Medical Oncology Unit - FT Nights",
+   "old": null,
+   "new": "Nursing Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904055459",
+   "title": "Contract Specialist",
+   "old": "Logisticians",
+   "new": "Logisticians",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904384357",
+   "title": "Healthcare Assistant-MICU-Sharp Memorial Hospital-Night Shift-Full-Time",
+   "old": null,
+   "new": "Medical Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3904384452",
+   "title": "Drafter/CAD Operator IV",
+   "old": "Mechanical Drafters",
+   "new": "Mechanical Drafters",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904393087",
+   "title": "Contracts Manager I",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904583316",
+   "title": "Procurement Manager \u2013 Distribution",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904703957",
+   "title": "Certified Nursing Assistant (CNA)",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904927149",
+   "title": "Brand Content Manager (Social Media and Discord)",
+   "old": "Marketing Managers",
+   "new": "Marketing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904953470",
+   "title": "Sourcing Manager",
+   "old": "Purchasing Managers",
+   "new": "Purchasing Managers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3904988280",
+   "title": "Healthcare Assistant-Guest Services-Sharp Memorial Hospital-Variable shift-Per Diem",
+   "old": null,
+   "new": "Medical Assistants",
+   "how": "llm",
+   "skipped": "title not in posting text (no evidence span)"
+  },
+  {
+   "job": "job_3905206605",
+   "title": "Service Coordinator",
+   "old": "Medical Secretaries and Administrative Assistants",
+   "new": "Medical Secretaries and Administrative Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905210225",
+   "title": "Certified Nurse Assistant",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905233922",
+   "title": "Interior Design Assistant",
+   "old": "Interior Designers",
+   "new": "Interior Designers",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905293465",
+   "title": "Sr. Buyer III",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905334487",
+   "title": "Certified Nursing Assistant - LTC",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905340038",
+   "title": "Senior Account Executive",
+   "old": "Public Relations Specialists",
+   "new": "Public Relations Specialists",
+   "how": "llm"
+  },
+  {
+   "job": "job_3905849884",
+   "title": "Patient Care Technician",
+   "old": "Nursing Assistants",
+   "new": "Nursing Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906225629",
+   "title": "Lead Pricing Analyst",
+   "old": "Cost Estimators",
+   "new": "Cost Estimators",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906225988",
+   "title": "Certified Medical Assistant/BA",
+   "old": null,
+   "new": "Medical Assistants",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906236202",
+   "title": "Senior Media Manager",
+   "old": "Media Programming Directors",
+   "new": "Media Programming Directors",
+   "how": "llm"
+  },
+  {
+   "job": "job_3906248221",
+   "title": "Purchasing Agent",
+   "old": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "new": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+   "how": "llm"
+  }
+ ],
+ "summary": {
+  "roles": {
+   "total": 17,
+   "changed": 0
+  },
+  "jobs": {
+   "total": 80,
+   "changed": 12
+  }
+ }
+}

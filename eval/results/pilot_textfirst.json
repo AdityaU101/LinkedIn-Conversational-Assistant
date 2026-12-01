@@ -1,0 +1,19 @@
+{
+ "cv": "cvk_85918100",
+ "items": 20,
+ "raters": [
+  "rater_A",
+  "rater_B"
+ ],
+ "mean_text_first": 3.15,
+ "mean_graph_first": 3.15,
+ "diff": 0.0,
+ "text_first_better": 8,
+ "graph_first_better": 7,
+ "wilcoxon_p": 0.8815,
+ "share_rated_4plus": {
+  "text_first": 0.375,
+  "graph_first": 0.325
+ },
+ "text_first_fallbacks": 2
+}
